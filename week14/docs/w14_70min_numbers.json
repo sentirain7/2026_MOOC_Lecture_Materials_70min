@@ -1,0 +1,446 @@
+{
+ "06": {
+  "aspect_U": {
+   "SA-Hopane": 9.44,
+   "SA-Squalane": 8.5,
+   "AR-DOCHN": 2.08,
+   "AS-Pyrrole": 2.31
+  },
+  "Rg_U": {
+   "SA-Hopane": 5.51,
+   "SA-Squalane": 7.19,
+   "AR-DOCHN": 5.2,
+   "AS-Pyrrole": 6.47
+  },
+  "AAA1_b_aspect": {
+   "non_aging": 5.95,
+   "short_aging": 5.38,
+   "long_aging": 7.33
+  }
+ },
+ "07": {
+  "AS-Thio_U_on": 73
+ },
+ "08": {
+  "min": [
+   "U-SA-Squalane-0293",
+   14
+  ],
+  "max": [
+   "S-AS-Pyrrole-0293",
+   88
+  ],
+  "union": 367,
+  "empty": 657,
+  "single": 86,
+  "n_mol": 32
+ },
+ "09": {
+  "U-AS-Thio-0293|S-AS-Thio-0293": [
+   60,
+   95,
+   0.632
+  ],
+  "U-AS-Thio-0293|L-AS-Thio-0293": [
+   39,
+   112,
+   0.348
+  ],
+  "S-RE-Thio-0293|L-RE-Thio-0293": [
+   45,
+   50,
+   0.9
+  ],
+  "U-SA-Squalane-0293|U-SA-Hopane-0293": [
+   7,
+   53,
+   0.132
+  ],
+  "U-AS-Thio-0293|U-AS-Pyrrole-0293": [
+   35,
+   112,
+   0.312
+  ],
+  "RE-Thio_nO": [
+   2,
+   3
+  ]
+ },
+ "14": {
+  "AAA1": {
+   "n_heavy": [
+    32.9861,
+    35.6914
+   ],
+   "aro_frac": [
+    0.4516,
+    0.4114
+   ],
+   "O_frac": [
+    0.0023,
+    0.0021
+   ]
+  },
+  "AAK1": {
+   "n_heavy": [
+    33.8333,
+    36.7288
+   ],
+   "aro_frac": [
+    0.4643,
+    0.4256
+   ],
+   "O_frac": [
+    0.0022,
+    0.002
+   ]
+  },
+  "AAM1": {
+   "n_heavy": [
+    34.7222,
+    35.8883
+   ],
+   "aro_frac": [
+    0.3534,
+    0.3453
+   ],
+   "O_frac": [
+    0.0037,
+    0.0033
+   ]
+  },
+  "check_b_n_heavy": {
+   "AAA1": 32.986,
+   "AAK1": 33.833,
+   "AAM1": 34.722
+  }
+ },
+ "18": {
+  "rows": 672,
+  "nunique": {
+   "temperature_K": 12,
+   "b_n_heavy": 9,
+   "b_HC_ratio": 9,
+   "b_O_frac": 9,
+   "b_hetero_frac": 9,
+   "b_aro_frac": 9,
+   "b_MW": 9,
+   "b_logP": 9,
+   "b_TPSA": 9,
+   "b_Rg": 9,
+   "b_aspect": 9,
+   "add_density": 6,
+   "add_inorganic": 2,
+   "add_polymer": 2,
+   "add_aspect": 6,
+   "add_stiffness": 3,
+   "add_nano": 2
+  }
+ },
+ "38": {
+  "temperature_K": 11,
+  "b_n_heavy": 8,
+  "b_HC_ratio": 8,
+  "b_O_frac": 8,
+  "b_hetero_frac": 8,
+  "b_aro_frac": 8,
+  "b_MW": 8,
+  "b_logP": 8,
+  "b_TPSA": 8,
+  "b_Rg": 8,
+  "b_aspect": 8,
+  "add_density": 5,
+  "add_inorganic": 1,
+  "add_polymer": 1,
+  "add_aspect": 5,
+  "add_stiffness": 2,
+  "add_nano": 1
+ },
+ "20": {
+  "groups": 54,
+  "n12": 45,
+  "AAA1_none": {
+   "AAA1|none|L": 32,
+   "AAA1|none|S": 32,
+   "AAA1|none|U": 30
+  },
+  "small": {
+   "AAM1|SBS_3_7|L": 4,
+   "AAK1|SBS_3_7|L": 5,
+   "AAK1|SBS_3_7|S": 5,
+   "AAM1|SBS_3_7|S": 7,
+   "AAM1|SBS_3_7|U": 8,
+   "AAK1|SBS_3_7|U": 9
+  },
+  "by_additive": {
+   "Carbon_Nano_Tube": 108,
+   "Graphine": 108,
+   "Lignin": 108,
+   "SBS_3_7": 74,
+   "SiO2": 108,
+   "none": 166
+  },
+  "AAA1_none_share_groups": 5.6,
+  "AAA1_none_share_rows": 14.0
+ },
+ "21": {
+  "n": 670,
+  "min": 0.888,
+  "max": 1.139,
+  "n_1.00_1.04": 198,
+  "n_ge_1.10": 11,
+  "top5pct_n": 34,
+  "top5pct_by_add": {
+   "SiO2": 15,
+   "Lignin": 6,
+   "Carbon_Nano_Tube": 4,
+   "Graphine": 3,
+   "none": 3,
+   "SBS_3_7": 3
+  },
+  "hist": [
+   {
+    "lo": 0.88,
+    "n": 4,
+    "by": {
+     "none": 1,
+     "SBS_3_7": 1,
+     "Carbon_Nano_Tube": 1,
+     "Graphine": 1
+    }
+   },
+   {
+    "lo": 0.9,
+    "n": 24,
+    "by": {
+     "none": 12,
+     "SBS_3_7": 5,
+     "Graphine": 3,
+     "Lignin": 2,
+     "Carbon_Nano_Tube": 2
+    }
+   },
+   {
+    "lo": 0.92,
+    "n": 37,
+    "by": {
+     "none": 11,
+     "Carbon_Nano_Tube": 7,
+     "Graphine": 7,
+     "SBS_3_7": 5,
+     "Lignin": 4,
+     "SiO2": 3
+    }
+   },
+   {
+    "lo": 0.94,
+    "n": 51,
+    "by": {
+     "none": 17,
+     "SBS_3_7": 10,
+     "Graphine": 9,
+     "Carbon_Nano_Tube": 6,
+     "Lignin": 5,
+     "SiO2": 4
+    }
+   },
+   {
+    "lo": 0.96,
+    "n": 66,
+    "by": {
+     "none": 20,
+     "Carbon_Nano_Tube": 12,
+     "Lignin": 10,
+     "SBS_3_7": 9,
+     "Graphine": 9,
+     "SiO2": 6
+    }
+   },
+   {
+    "lo": 0.98,
+    "n": 84,
+    "by": {
+     "none": 24,
+     "SBS_3_7": 13,
+     "Carbon_Nano_Tube": 13,
+     "Lignin": 12,
+     "Graphine": 12,
+     "SiO2": 10
+    }
+   },
+   {
+    "lo": 1.0,
+    "n": 101,
+    "by": {
+     "none": 29,
+     "Carbon_Nano_Tube": 19,
+     "Graphine": 18,
+     "Lignin": 15,
+     "SiO2": 11,
+     "SBS_3_7": 9
+    }
+   },
+   {
+    "lo": 1.02,
+    "n": 97,
+    "by": {
+     "none": 24,
+     "Graphine": 18,
+     "Lignin": 16,
+     "SiO2": 16,
+     "Carbon_Nano_Tube": 16,
+     "SBS_3_7": 7
+    }
+   },
+   {
+    "lo": 1.04,
+    "n": 90,
+    "by": {
+     "Lignin": 20,
+     "SiO2": 19,
+     "Carbon_Nano_Tube": 15,
+     "none": 14,
+     "Graphine": 14,
+     "SBS_3_7": 8
+    }
+   },
+   {
+    "lo": 1.06,
+    "n": 64,
+    "by": {
+     "SiO2": 19,
+     "none": 11,
+     "Lignin": 11,
+     "Graphine": 11,
+     "Carbon_Nano_Tube": 8,
+     "SBS_3_7": 4
+    }
+   },
+   {
+    "lo": 1.08,
+    "n": 41,
+    "by": {
+     "Lignin": 12,
+     "SiO2": 11,
+     "Carbon_Nano_Tube": 7,
+     "Graphine": 5,
+     "none": 3,
+     "SBS_3_7": 3
+    }
+   },
+   {
+    "lo": 1.1,
+    "n": 9,
+    "by": {
+     "SiO2": 7,
+     "Graphine": 1,
+     "Carbon_Nano_Tube": 1
+    }
+   },
+   {
+    "lo": 1.12,
+    "n": 2,
+    "by": {
+     "SiO2": 2
+    }
+   }
+  ]
+ },
+ "25": {
+  "in": 63.2,
+  "out": 36.8
+ },
+ "34": {
+  "all": 0.0078,
+  "by_add": {
+   "Carbon_Nano_Tube": 0.0046,
+   "Graphine": 0.0047,
+   "Lignin": 0.0054,
+   "SBS_3_7": 0.0074,
+   "none": 0.0078,
+   "SiO2": 0.0132
+  },
+  "bias_SiO2": -0.0063,
+  "worst_group": [
+   "AAA1|SiO2|L",
+   0.0215
+  ],
+  "by_T": {
+   "213.0": 0.0125,
+   "233.0": 0.01,
+   "253.0": 0.0066,
+   "273.0": 0.0066,
+   "293.0": 0.0063,
+   "313.0": 0.0069,
+   "333.0": 0.0066,
+   "353.0": 0.0064,
+   "373.0": 0.0074,
+   "393.0": 0.0086,
+   "413.0": 0.0066,
+   "433.0": 0.0071
+  }
+ },
+ "40": {
+  "pts": [
+   [
+    "AAA1",
+    "non_aging",
+    0.0023,
+    9.998
+   ],
+   [
+    "AAA1",
+    "short_aging",
+    0.0389,
+    9.3586
+   ],
+   [
+    "AAA1",
+    "long_aging",
+    0.0695,
+    8.7131
+   ],
+   [
+    "AAK1",
+    "non_aging",
+    0.0022,
+    10.1454
+   ],
+   [
+    "AAK1",
+    "short_aging",
+    0.0407,
+    9.4751
+   ],
+   [
+    "AAK1",
+    "long_aging",
+    0.073,
+    8.7916
+   ],
+   [
+    "AAM1",
+    "non_aging",
+    0.0037,
+    10.1712
+   ],
+   [
+    "AAM1",
+    "short_aging",
+    0.0411,
+    9.6306
+   ],
+   [
+    "AAM1",
+    "long_aging",
+    0.07,
+    9.1646
+   ]
+  ],
+  "r_672": -0.961
+ },
+ "42": {
+  "3!": 6,
+  "17!": 355700000000000.0
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "06_atoms": {
+  "molar_mass": 92.14,
+  "atoms_per_cm3": 8.454e+22,
+  "atoms_per_um3": 84540000000.0,
+  "atoms_per_nm3": 84.5,
+  "atoms_10nm_box": 84500.0
+ },
+ "07_22_toluene_bonds": {
+  "ca-ca": {
+   "r0": 1.3986,
+   "K": 354.25,
+   "mu": 6.005,
+   "period_fs": 28.3,
+   "wavenumber_cm-1": 1179,
+   "hnu_over_kT_300K": 5.7
+  },
+  "ca-c3": {
+   "r0": 1.5147,
+   "K": 243.91,
+   "mu": 6.005,
+   "period_fs": 34.1,
+   "wavenumber_cm-1": 979,
+   "hnu_over_kT_300K": 4.7
+  },
+  "ca-ha": {
+   "r0": 1.086,
+   "K": 360.69,
+   "mu": 0.93,
+   "period_fs": 11.0,
+   "wavenumber_cm-1": 3024,
+   "hnu_over_kT_300K": 14.5
+  },
+  "c3-hc": {
+   "r0": 1.0962,
+   "K": 345.25,
+   "mu": 0.93,
+   "period_fs": 11.3,
+   "wavenumber_cm-1": 2959,
+   "hnu_over_kT_300K": 14.2
+  }
+ },
+ "08_times": {
+  "model_CC_period_fs": 24.3,
+  "load_10rad_s_period_s": 0.628
+ },
+ "09_fill_55_300_1000K": {
+  "54.9": {
+   "kT": 0.109,
+   "eps_over_kT": 0.999,
+   "thermal_stretch_A": 0.015
+  },
+  "300": {
+   "kT": 0.596,
+   "eps_over_kT": 0.183,
+   "thermal_stretch_A": 0.035
+  },
+  "1000": {
+   "kT": 1.987,
+   "eps_over_kT": 0.055,
+   "thermal_stretch_A": 0.064
+  }
+ },
+ "09_energy": {
+  "kT_300K": 0.596,
+  "eps_over_kT": 0.183,
+  "bond_0.1A_kcal": 4.78,
+  "bond_0.1A_over_kT": 8.0,
+  "thermal_stretch_A": 0.0353,
+  "thermal_stretch_pct_of_1.387": 2.5,
+  "T_eps_equals_kT_K": 54.9
+ },
+ "10_speed": {
+  "C_mean_300_m_s": 727,
+  "H_mean_300_m_s": 2510,
+  "C_mean_A_fs": 0.0073,
+  "C_1fs_move_pct_of_1.387": 0.52
+ },
+ "47_vmp": {
+  "C_100": 372,
+  "C_300": 644,
+  "C_600": 911,
+  "H_300": 2225
+ },
+ "21_debroglie_A": {
+  "H_100K": 1.74,
+  "H_300K": 1.0,
+  "H_600K": 0.71,
+  "C_100K": 0.5,
+  "C_300K": 0.29,
+  "C_600K": 0.21,
+  "O_100K": 0.44,
+  "O_300K": 0.25,
+  "O_600K": 0.18,
+  "Ar_100K": 0.28,
+  "Ar_300K": 0.16,
+  "Ar_600K": 0.11
+ },
+ "29_reduced": {
+  "T_unit_K": 54.9,
+  "tau_fs": 1745,
+  "T300_reduced": 5.47,
+  "T0_0.3_K": 16,
+  "T0_1.2_K": 66
+ },
+ "32_barrier": {
+  "e5": 148.4,
+  "e10": 22000.0,
+  "e20": 485000000.0,
+  "5kT_kcal": 3.0,
+  "10kT_kcal": 5.96,
+  "20kT_kcal": 11.9
+ },
+ "36_37_integrators": {
+  "euler_energy_ratio_per_period": 4.7,
+  "euler": {
+   "max_rel_err": 2985.8434,
+   "final_rel_E": 2986.8434,
+   "diverged_at_fs": 124.0
+  },
+  "rk4_300fs": {
+   "max_rel_err": 0.0012,
+   "final_rel_E": 0.9988,
+   "diverged_at_fs": null
+  },
+  "rk4_10ps": {
+   "max_rel_err": 0.04,
+   "final_rel_E": 0.96,
+   "diverged_at_fs": null
+  },
+  "rk4_100ps": {
+   "max_rel_err": 0.335,
+   "final_rel_E": 0.665,
+   "diverged_at_fs": null
+  },
+  "verlet_300fs": {
+   "max_rel_err": 0.0167,
+   "final_rel_E": 0.9903,
+   "diverged_at_fs": null
+  },
+  "verlet_10ps": {
+   "max_rel_err": 0.0167,
+   "final_rel_E": 0.9974,
+   "diverged_at_fs": null
+  },
+  "verlet_100ps": {
+   "max_rel_err": 0.0167,
+   "final_rel_E": 0.9892,
+   "diverged_at_fs": null
+  },
+  "rk4_dt4_300fs": {
+   "max_rel_err": 0.6683,
+   "final_rel_E": 0.3317,
+   "diverged_at_fs": null
+  }
+ },
+ "38_reversibility_A": {
+  "verlet_1000": 6.9e-17,
+  "euler_50": 2.4
+ },
+ "42_verlet_period_fs": {
+  "1": {
+   "period": 24.27,
+   "pct": -0.3
+  },
+  "4": {
+   "period": 23.16,
+   "pct": -4.8
+  },
+  "6": {
+   "period": 21.27,
+   "pct": -12.6
+  }
+ },
+ "18_27_48_energy_csv": {
+  "rows": 1001,
+  "K_min": 35.8,
+  "K_max": 46.0,
+  "U_min": -18.5,
+  "U_max": -8.4,
+  "E_min": 27.4494,
+  "E_max": 27.4502,
+  "K_std": 2.12,
+  "U_std": 2.12,
+  "U_mean": -13.36,
+  "K_mean": 40.81,
+  "T_mean": 213.9,
+  "equipartition_K_from_T": 40.8
+ },
+ "49_sensitivity": {
+  "dist_A_by_ps": {
+   "1": 1.06e-07,
+   "2": 6.03e-06,
+   "3": 0.000262,
+   "4": 0.012,
+   "5": 0.473,
+   "6": 14.1,
+   "7": 50.0,
+   "8": 65.7,
+   "9": 66.5,
+   "10": 66.8,
+   "11": 74.4,
+   "12": 72.4,
+   "13": 73.1,
+   "14": 70.7,
+   "15": 70.4,
+   "16": 70.6,
+   "17": 71.6,
+   "18": 74.1,
+   "19": 71.0,
+   "20": 66.7
+  },
+  "T_mean_10_20ps": [
+   216.9,
+   217.2
+  ]
+ },
+ "50_eps": 2.220446049250313e-16,
+ "50_order": {
+  "(0.1+0.2)+0.3": "0.6000000000000001",
+  "0.1+(0.2+0.3)": "0.6000000000000000"
+ },
+ "52_budget_default": {
+  "steps": 5000000.0,
+  "frames": 2500.0,
+  "coords_85000": 637500000,
+  "pairs_85000": 3612457500.0
+ },
+ "30_pair3_kcal": {
+  "AB_5.00": -0.039,
+  "BC_3.82": -0.109,
+  "CA_4.20": -0.088,
+  "sum": -0.236
+ }
+}
