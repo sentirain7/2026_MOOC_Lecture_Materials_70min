@@ -17,6 +17,8 @@
 | I-5 | 전체 점검(작은 MD 한 번 · 폐루프 재생 1라운드) | W01 끝 · W06 · W18 | 3분 |
 | I-6 | 설치 오류 진단 | 언제든 | · |
 
+- 저장소를 아직 받지 못했다면(git 없음): git 이 없으면: Claude Code 를 연 폴더에서 「https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min 저장소를 이 폴더에 내려받아라(git 이 없으면 설치하거나 ZIP 으로 받아 풀어라)」라고 지시한다 · 또는 저장소 화면 「Code → Download ZIP」으로 받아 푼다.
+
 ---
 
 ## I-1 · conda (Miniforge)

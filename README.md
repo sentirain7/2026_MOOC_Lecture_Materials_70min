@@ -19,6 +19,8 @@ https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min
 git clone https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min.git
 cd 2026_MOOC_Lecture_Materials_70min
 ```
+- git 이 없으면: Claude Code 를 연 폴더에서 「https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min 저장소를 이 폴더에 내려받아라(git 이 없으면 설치하거나 ZIP 으로 받아 풀어라)」라고 지시한다 · 또는 저장소 화면 「Code → Download ZIP」으로 받아 푼다.
+
 1. **Claude Code 설치**(W01 · 사람이 직접 설치하는 유일한 프로그램) → `docs/claude_code_quickstart.md`
 2. **나머지 설치**는 Claude Code 에 지시문을 붙여 넣는다 → `docs/install_prompts.md` (I-1 conda · I-2 강좌 환경 `mdai` · I-3 Zotero · I-4 Obsidian · I-5 전체 점검)
 3. **매주**: `conda activate mdai` → `cd 2026_MOOC_Lecture_Materials_70min/weekNN` → `claude` → 덱의 지시문 붙여 넣기 → 결과 `out/` ↔ 기준 `expected_output/`
@@ -74,6 +76,8 @@ You extract target values from the literature, compute them with molecular dynam
 git clone https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min.git
 cd 2026_MOOC_Lecture_Materials_70min
 ```
+- No git? Ask Claude Code: "Download the repository https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min into this folder (install git, or fetch and unzip the ZIP)" · or use "Code → Download ZIP" on the repository page.
+
 1. **Install Claude Code** (W01 · the only program you install by hand) → `docs/claude_code_quickstart.md`
 2. **Install everything else** by pasting prompts into Claude Code → `docs/install_prompts.md` (I-1 conda · I-2 course environment `mdai` · I-3 Zotero · I-4 Obsidian · I-5 full check)
 3. **Every week**: `conda activate mdai` → `cd 2026_MOOC_Lecture_Materials_70min/weekNN` → `claude` → paste the deck prompt → compare your results in `out/` with the reference in `expected_output/`

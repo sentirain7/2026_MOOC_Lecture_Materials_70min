@@ -10,7 +10,7 @@
 | 운영체제 | macOS 13 이상 · Ubuntu 20.04 이상 · Windows 10/11 (WSL2 Ubuntu 권장) · RAM 4 GB 이상 · 인터넷 |
 | 계정 | Claude 유료 요금제(Pro 이상) 또는 Claude Console(API) 계정 · 무료 요금제로는 Claude Code 를 쓸 수 없음 · 가격은 https://claude.com/pricing |
 | conda | Miniforge 또는 Anaconda · 강좌 환경 `mdai` 을 만든다 |
-| 저장소 | `git clone https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min.git` 로 받은 이 폴더 |
+| 저장소 | `git clone https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min.git` 로 받은 이 폴더 · git 이 없으면: Claude Code 를 연 폴더에서 「https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min 저장소를 이 폴더에 내려받아라(git 이 없으면 설치하거나 ZIP 으로 받아 풀어라)」라고 지시한다 · 또는 저장소 화면 「Code → Download ZIP」으로 받아 푼다. |
 
 ## 2. 설치 (처음 1회)
 ```bash
