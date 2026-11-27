@@ -83,7 +83,7 @@ def lj_fluid(n_side=4, rho=0.012, T0=300.0, dt=1.0, steps=1000, rc=8.5, seed=1):
     np.savez_compressed(OUT / "lj_fluid_final.npz", pos=pos, vel=vel, L=L)
     e = arr[:, 4]; drift = (e[-1] - e[0]) / abs(e[0]) if e[0] else float("nan")
     return {"N": N, "L_A": round(L, 3), "steps": steps, "dt_fs": dt, "E0": round(e[0], 4), "E_end": round(e[-1], 4),
-            "drift_rel": round(float(drift), 5), "E_std_rel": round(float(e.std() / abs(e.mean())), 5), "T_mean": round(float(arr[:, 5].mean()), 1)}
+            "drift_rel": round(float(drift), 5), "E_std_rel": round(float(e.std() / abs(e.mean())), 5), "T_mean": round(float(arr[130:, 5].mean()), 1), "T_mean_skip_steps": 130}   # 보고 온도 = 초기 구간(130 스텝)을 뺀 시간 평균(덱 19장)
 
 
 if __name__ == "__main__":

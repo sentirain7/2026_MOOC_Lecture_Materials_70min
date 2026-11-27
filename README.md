@@ -2,7 +2,7 @@ https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min
 
 # 2026 MOOC 강의자료 · 건설소재 역설계 도구 개발을 위한 AI와 분자동역학 활용
 
-> **70분판(2026-11 개정)**: 18주 · 주당 약 70분 · 주차마다 약 55 ~ 62장 · 평가문항 10개
+> **70분판(2026-11 개정)**: 18주 · 주당 약 84 ~ 91분(용어 · 원리 설명 보강 포함) · 주차마다 약 55 ~ 62장 · 평가문항 10개
 >
 > 수강생은 이 README 와 [사용자 가이드](사용자_가이드.md)부터 읽는다.
 >
@@ -10,7 +10,7 @@ https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min
 
 *AI and Molecular Dynamics for Developing Inverse-Design Tools for Construction Materials*
 
-한국건설기술연구원 윤태영(Taeyoung Yun) · **18주 강좌**(주당 약 70분 · 5차시 × 약 14분) · 2026
+한국건설기술연구원 윤태영(Taeyoung Yun) · **18주 강좌**(주당 약 84 ~ 91분 · 5차시 × 약 17분) · 2026
 
 문헌에서 목표값을 뽑고, 분자동역학(MD)으로 계산하고, 인공지능 대리모델로 다음 계산을 고르는 **역설계 폐루프**를 내 컴퓨터에서 직접 한 바퀴 돌린다. 모든 실습은 터미널의 **Claude Code** 에 강의 덱의 지시문을 붙여 넣는 방식으로 한다.
 
@@ -63,11 +63,11 @@ cd 2026_MOOC_Lecture_Materials_70min
 
 # 2026 MOOC Course Materials (English) · AI and Molecular Dynamics for Developing Inverse-Design Tools for Construction Materials
 
-> **70-minute edition (revised 2026-11)**: 18 weeks · about 70 min per week · about 55–62 slides per week · 10 assessment items per week
+> **70-minute edition (revised 2026-11)**: 18 weeks · about 84–91 min per week (incl. term and concept explanations) · about 55–62 slides per week · 10 assessment items per week
 >
 > Students: start with this README and the [User Guide](사용자_가이드.md) (Korean).
 
-Taeyoung Yun, Korea Institute of Civil Engineering and Building Technology (KICT) · **18-week course** (about 70 min per week · 5 sessions × about 14 min) · 2026
+Taeyoung Yun, Korea Institute of Civil Engineering and Building Technology (KICT) · **18-week course** (about 84–91 min per week · 5 sessions × about 17 min) · 2026
 
 You extract target values from the literature, compute them with molecular dynamics (MD), and let an AI surrogate model choose the next calculation. In this way you run one full **inverse-design closed loop** on your own computer. Every exercise works the same way: paste the prompt from the lecture deck into **Claude Code** in your terminal.
 

@@ -7,5 +7,6 @@
   "E_end": 27.4498,
   "drift_rel": -1e-05,
   "E_std_rel": 1e-05,
-  "T_mean": 213.9
+  "T_mean": 211.1,
+  "T_mean_skip_steps": 130
 }
