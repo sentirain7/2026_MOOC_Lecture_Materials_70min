@@ -5,7 +5,7 @@
 | 덱 | `slides/W02_계산환경과문헌도구.html` (60장 · 91분 · 5차시 · v3) |
 | 학습목표 | ① Claude Code 를 설치 · 로그인하고 주차 폴더에서 노트북 실행을 지시 · 승인한 뒤 `out/` 과 `expected_output/` 을 비교한다 (권한 모드 · CLAUDE.md · `!` · `@` · Esc · `/clear`) ② 셸 명령 6개(pwd · ls · cd · mkdir · cp · python3)를 쓴다 ③ Python 5요소(변수 · 리스트 · 반복 · 함수 · import)로 짧은 스크립트를 읽는다 ④ 저장소를 clone · pull 하고 주차 폴더 순서(README → notebooks → out → expected_output)를 따른다 ⑤ 불리언 검색식을 짜고 DOI 정규화로 중복을 제거한다 ⑥ Zotero 인용키와 Obsidian 위키링크의 역할을 안다 |
 | 선수 지식 | W01 실습 완료 (mdai 환경 · `setup_report.json` ok) |
-| 소요 시간 | 강의 91분(70분 + 용어 · 원리 설명 보강) + 실습 20분 (+ 선택 10분) |
+| 소요 시간 | 강의 91분 + 실습 20분 (+ 선택 10분) |
 | 새 용어 (12) | 덱 11장: 저장소 · 불리언 검색식 · 인용키 · 위키링크 · 셸 · Claude Code(CLAUDE.md · 권한 승인) / 덱 58장: 체계적 문헌고찰 · 눈덩이 추적 · 서지 메타데이터 · 오픈 액세스 · 상대 경로 · 커밋 → `../GLOSSARY.md` |
 | 준비물 | Claude 유료 요금제(Pro 이상) 또는 Console(API) 계정 · conda `mdai` · Zotero · Obsidian(설치 지시 I-3 · I-4 = `../docs/install_prompts.md`) · GitHub 계정 |
 

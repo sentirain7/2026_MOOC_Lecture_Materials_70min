@@ -2,7 +2,7 @@ https://github.com/sentirain7/2026_MOOC_Lecture_Materials_70min
 
 # 2026 MOOC 강의자료 · 건설소재 역설계 도구 개발을 위한 AI와 분자동역학 활용
 
-> **70분판(2026-11 개정)**: 18주 · 주당 약 84 ~ 91분(용어 · 원리 설명 보강 포함) · 주차마다 약 55 ~ 62장 · 평가문항 10개
+> **2026-11 개정**: 18주 · 주당 약 84 ~ 91분 · 주차마다 약 55 ~ 62장 · 평가문항 10개
 >
 > 수강생은 이 README 와 [사용자 가이드](사용자_가이드.md)부터 읽는다.
 >
@@ -63,7 +63,7 @@ cd 2026_MOOC_Lecture_Materials_70min
 
 # 2026 MOOC Course Materials (English) · AI and Molecular Dynamics for Developing Inverse-Design Tools for Construction Materials
 
-> **70-minute edition (revised 2026-11)**: 18 weeks · about 84–91 min per week (incl. term and concept explanations) · about 55–62 slides per week · 10 assessment items per week
+> **Revised 2026-11**: 18 weeks · about 84–91 min per week · about 55–62 slides per week · 10 assessment items per week
 >
 > Students: start with this README and the [User Guide](사용자_가이드.md) (Korean).
 
