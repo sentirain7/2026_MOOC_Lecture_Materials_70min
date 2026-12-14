@@ -1,6 +1,6 @@
-"""W18 70분판 덱 「계산값」 재현 (2026-11-26 · 모듈 W16-W18 검토)
+"""W18 덱 「계산값」 재현 (2026-11-26 · 모듈 W16-W18 검토)
 저장소 파일만 읽는다: loop/expected_output/avg_molecule_2target(_ehvi) · week17/expected_output · loop/config/loop.yaml 의 폭(0.02 · 20)
-실행: python3 repo/week18/docs/w18_70min_values.py  (repo 위치 기준 경로 · 결과 = 같은 폴더 w18_70min_values.txt)
+실행: python3 repo/week18/docs/w18_values.py  (repo 위치 기준 경로 · 결과 = 같은 폴더 w18_values.txt)
 """
 import csv, json, statistics as st
 from pathlib import Path

@@ -4,7 +4,7 @@
 반응식(시멘트 화학 표기 · C = CaO · S = SiO2 · A = Al2O3 · F = Fe2O3 · S̄ = SO3 · H = H2O):
   2 C3S + 6 H → C3S2H3 + 3 CH            2 C2S + 4 H → C3S2H3 + CH
   C3A + 3 CS̄H2 + 26 H → C6AS̄3H32          C4AF + 2 CH + 10 H → C3AH6 + C3FH6
-출처: Mindess · Young · Darwin, Concrete 2판 · Taylor, Cement Chemistry 2판 (원본 08주차 덱 12장).
+출처: Mindess · Young · Darwin, Concrete 2판 · Taylor, Cement Chemistry 2판 (원본 08주차 덱 슬라이드 12).
 가정: 석고 충분 · C3A 전량 에트린자이트 · C-S-H = C3S2H3 이상화(실제 Ca/Si ≈ 1.7 · 물 함량 가변) · 완전 수화 · 나머지 질량 불활성.
 """
 import argparse, json

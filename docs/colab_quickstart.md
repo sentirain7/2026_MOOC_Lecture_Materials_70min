@@ -1,4 +1,4 @@
-# (선택 경로) Colab · 셸 · Python 최소 안내 (W02 v1 1차시 5장의 설명을 문서로)
+# (선택 경로) Colab · 셸 · Python 최소 안내 (W02 v1 1차시 슬라이드 5 의 설명을 문서로)
 
 > 2026-11-14 부터 이 강좌의 기본 실습 환경은 **Claude Code + 내 컴퓨터(conda mdai)** 이다 · `docs/claude_code_quickstart.md`. 이 문서는 Colab 으로 노트북만 열어 보려는 경우를 위한 참고로 남긴다. 셸 명령 6개 · 오류 읽기 · Python 5요소 설명은 터미널에서도 그대로 쓴다(앞의 `!` · `%cd` 만 빼고).
 

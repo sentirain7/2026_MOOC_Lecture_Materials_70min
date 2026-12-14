@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""W14 70분판 새 장 숫자 재현 (2026-11-26) — 저장소 파일을 세고 나눈 값만 · 모델 재학습 없음.
-  실행: python3 repo/week14/docs/w14_70min_numbers.py   (pandas 필요 · mdai 환경)
-  출력: docs/w14_70min_numbers.json (장 번호별 값) · docs/w14_70min_deckdata.json (덱 W14X 블록에 넣는 그림용 값)
-  난수 없음(25장 추첨 시연은 덱 스크립트 안 고정 시드 rnd(5) · 데이터 아님).
+"""W14 덱 새 슬라이드 숫자 재현 (2026-11-26) — 저장소 파일을 세고 나눈 값만 · 모델 재학습 없음.
+  실행: python3 repo/week14/docs/w14_numbers.py   (pandas 필요 · mdai 환경)
+  출력: docs/w14_numbers.json (슬라이드 번호별 값) · docs/w14_deckdata.json (덱 W14X 블록에 넣는 그림용 값)
+  난수 없음(슬라이드 25 추첨 시연은 덱 스크립트 안 고정 시드 rnd(5) · 데이터 아님).
 """
 import json, math
 from pathlib import Path
@@ -99,7 +99,7 @@ R['40'] = {'pts': bf[['binder_type', 'aging_state', 'b_O_frac', 'b_logP']].round
 # 42 순서 수
 R['42'] = {'3!': 6, '17!': float(f'{math.factorial(17):.3e}')}
 
-json.dump(R, open(DOCS / 'w14_70min_numbers.json', 'w'), ensure_ascii=False, indent=1, default=str)
+json.dump(R, open(DOCS / 'w14_numbers.json', 'w'), ensure_ascii=False, indent=1, default=str)
 
 # ---- 덱 그림용 블록 W14X ----
 order = list(fp.keys())
@@ -124,5 +124,5 @@ F4 = ['temperature_K', 'b_logP', 'b_O_frac', 'add_density']
 X['dep'] = {'f': F4, 'x': [[round(float(v), 4) for v in dd[c]] for c in F4], 's': [[round(float(v), 5) for v in shv[c]] for c in F4],
             'add': ''.join('NSCGLB'['none SiO2 Carbon_Nano_Tube Graphine Lignin SBS_3_7'.split().index(a)] for a in dd.additive_type),
             'age': ''.join('USL'[['non_aging', 'short_aging', 'long_aging'].index(a)] for a in dd.aging)}
-json.dump(X, open(DOCS / 'w14_70min_deckdata.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+json.dump(X, open(DOCS / 'w14_deckdata.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print(json.dumps(R, ensure_ascii=False, indent=1, default=str)[:6000])

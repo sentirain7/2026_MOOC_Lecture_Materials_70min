@@ -1,6 +1,6 @@
 # week17 expected_output · 기준 결과 (2026-11-14 · mdai · MD 워크플로우 실제 실행)
 
-조건: LAMMPS 22 Jul 2025 - Update 6 (CPU · OpenMP) · AmberTools 26 · 표준 프로토콜 130 ps(Δt 1 fs · 최소화 → A 10 · B 20 · C 20 · D 20 · E 20 · P 40 ps) · 4코어(tol100_t2 만 2코어) · seed 4928460 · 단분자 상자 약 1,500 원자. 만든 명령 = `../../mdworkflow/mdwf.py` (`all --comp 이름=개수 --threads 4` · seed 1 → LAMMPS seed 4928460). 덱 W17 의 모든 실행 수치의 출처. 아래 표 「덱」 열 = 70분판 덱 장 번호(그 파일 값이 나오는 장).
+조건: LAMMPS 22 Jul 2025 - Update 6 (CPU · OpenMP) · AmberTools 26 · 표준 프로토콜 130 ps(Δt 1 fs · 최소화 → A 10 · B 20 · C 20 · D 20 · E 20 · P 40 ps) · 4코어(tol100_t2 만 2코어) · seed 4928460 · 단분자 상자 약 1,500 원자. 만든 명령 = `../../mdworkflow/mdwf.py` (`all --comp 이름=개수 --threads 4` · seed 1 → LAMMPS seed 4928460). 덱 W17 의 모든 실행 수치의 출처. 아래 표 「덱」 열 = 그 파일 값이 나오는 덱 슬라이드 번호.
 
 | 파일 · 폴더 | 내용 | 덱 |
 |---|---|---|

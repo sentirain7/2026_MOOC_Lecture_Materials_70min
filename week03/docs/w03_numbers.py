@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""W03 70분판 새 장 수치 재현 (덱 06 ~ 52장 · 저장소 상수 + CODATA 2018 · 실행: week03 폴더에서 python3 docs/w03_70min_numbers.py)
+"""W03 덱 수치 재현 (덱 슬라이드 6 ~ 52 · 저장소 상수 + CODATA 2018 · 실행: week03 폴더에서 python3 docs/w03_numbers.py)
 
 저장소 상수만 쓴다
   - scripts/lj_verlet.py : ε 0.109 kcal/mol · σ 3.40 Å · m 12.011 · 모형 C–C 결합 K 478.4 · μ 6.0055 · k_B 0.0019872 · 환산 4.184e-4
   - ../week04/data/Toluene_gaff2.json : 톨루엔 GAFF2 결합 K · r0
   - 톨루엔 밀도 0.86238 g/cm³ (NIST 실측 · repo/mdworkflow/README.md)
 CODATA 2018 : k_B 1.380649e-23 J/K · h 6.62607015e-34 J s · u 1.66053906660e-27 kg · N_A 6.02214076e23 · c 2.99792458e10 cm/s
-결과 → docs/w03_70min_numbers.json (덱 · 노트 · 평가문항의 근거 값)
+결과 → docs/w03_numbers.json (덱 · 노트 · 평가문항의 근거 값)
 """
 import json, math, sys
 from pathlib import Path
@@ -145,5 +145,5 @@ out["50_eps"] = sys.float_info.epsilon
 out["50_order"] = {"(0.1+0.2)+0.3": "%.16f" % ((0.1 + 0.2) + 0.3), "0.1+(0.2+0.3)": "%.16f" % (0.1 + (0.2 + 0.3))}
 out["52_budget_default"] = {"steps": 5e6, "frames": 5e6 / 2000, "coords_85000": 85000 * 3 * 2500, "pairs_85000": 85000 * 84999 / 2}
 out["30_pair3_kcal"] = {"AB_5.00": round(LV.lj_u(5.0), 3), "BC_3.82": round(LV.lj_u(3.82), 3), "CA_4.20": round(LV.lj_u(4.2), 3), "sum": round(LV.lj_u(5.0) + LV.lj_u(3.82) + LV.lj_u(4.2), 3)}
-(HERE / "docs" / "w03_70min_numbers.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+(HERE / "docs" / "w03_numbers.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(json.dumps(out, ensure_ascii=False, indent=1))

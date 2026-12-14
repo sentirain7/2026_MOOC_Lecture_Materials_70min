@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""W12 70분판 덱의 새 장에 쓴 계산값 재현 (2026-11-26).
+"""W12 덱의 새 슬라이드에 쓴 계산값 재현 (2026-11-26).
 
-실행: python3 docs/w70_numbers.py  (week12 폴더에서) → 표준 출력 = docs/w70_numbers.txt 와 같은 내용
+실행: python3 docs/w12_numbers.py  (week12 폴더에서) → 표준 출력 = docs/w12_numbers.txt 와 같은 내용
 - 산화물 몰질량 = scripts/clinker_phases.py 와 같은 값(CaO 56.077 · SiO2 60.084 · Al2O3 101.961 · Fe2O3 159.688)
 - CaCO3 100.086 · CO2 44.009 = IUPAC 표준 원자량(Ca 40.078 · C 12.011 · O 15.999)
 - 결합수 37.1 · 27.9 g = expected_output/hydration_products_A.json · _B.json

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""W10 70분판 덱 새 장 수치 재현 (2026-11-26) · 입력 = expected_output/ · data/ · out/(학생 실행과 같은 파일)
-실행: python3 docs/w10_70min_calc.py  (week10 폴더에서) → 표준 출력 = docs/w10_70min_calc.txt
+"""W10 덱 새 슬라이드 수치 재현 (2026-11-26) · 입력 = expected_output/ · data/ · out/(학생 실행과 같은 파일)
+실행: python3 docs/w10_calc.py  (week10 폴더에서) → 표준 출력 = docs/w10_calc.txt
 """
 import csv, json, math, statistics as st, sys
 from pathlib import Path
@@ -107,7 +107,7 @@ for tag in ("dry", "wet"):
         print(tag, f"격자 {g:.0f} Å", " · ".join(f"거리 {dd:.0f} → {expo(dump, ps['n_slab'], ps['n_water'], g, dd)[0]:.2f}" for dd in (3.0, 5.0, 7.0)))
     e0, s0, _ = expo(dump, ps["n_slab"], ps["n_water"], 2.0, 5.0, 0); print(tag, f"당기기 전(step {s0}) 2 Å · 5 Å → {e0:.2f}")
 
-# ---- 덱 그림용 자료(docs/w10_70min_deckdata.json) · 위 계산과 같은 입력 ----
+# ---- 덱 그림용 자료(docs/w10_deckdata.json) · 위 계산과 같은 입력 ----
 D = {}
 D["raw_dry"] = [round(r["sigma_MPa"]) for r in d]                               # 07 원시 반력 응력(20 스텝 평균)
 D["near_dry"] = [int(r["n_binder_near_slab"]) for r in d]                        # 21 석영 위 7.5 Å 띠 안 바인더 원자 수
@@ -130,5 +130,5 @@ if dump.exists():
             e, step, cov = expo(dump, ps["n_slab"], ps["n_water"], g, dd)
             grids[f"{int(g)}_{int(dd)}"] = {"e": round(e, 3), "nx": len(cov), "ny": len(cov[0]), "bits": "".join("1" if cov[i][j] else "0" for j in range(len(cov[0])) for i in range(len(cov)))}
 D["expgrid_dry_last"] = grids
-(R / "docs" / "w10_70min_deckdata.json").write_text(json.dumps(D, ensure_ascii=False, separators=(",", ":")))
-print("== 덱 자료 저장: docs/w10_70min_deckdata.json", len(json.dumps(D)), "bytes")
+(R / "docs" / "w10_deckdata.json").write_text(json.dumps(D, ensure_ascii=False, separators=(",", ":")))
+print("== 덱 자료 저장: docs/w10_deckdata.json", len(json.dumps(D)), "bytes")

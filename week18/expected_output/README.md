@@ -17,7 +17,7 @@ W18 의 기준 결과는 폐루프 폴더에 한 벌만 둔다. 재생 모드(`.
 | `runs/r*_*/` | 계산별 `cell.json` · `status.json` · `props.json` (궤적 · 로그는 용량 때문에 제외) | 10 · 42 |
 | `vault/runs/` · `vault/rounds/` | 실행 노트 12 · 라운드 노트 4 (재생 · 실행 때 `../../loop/vault/` 에 같은 노트가 생김) | 46 · 47 · 54 |
 
-## `../../loop/expected_output/avg_molecule_2target_ehvi/` · 같은 초기 6개 + EHVI (덱 39장)
+## `../../loop/expected_output/avg_molecule_2target_ehvi/` · 같은 초기 6개 + EHVI (덱 슬라이드 39)
 `loop_results.csv` · `state.json`: 라운드 1 ~ 3 선택 = benzothiophene-1x4 · benzene-2x1 / benzene-1x1 · benzene-1x2 / naphthalene-2x2 · naphthalene-2x9(ok False) · 최선 d 3.04 유지. 비교용 읽기 자료다(지금 코드로 재생하면 라운드 1 의 두 번째 후보부터 달라짐 · 재생 재현 대상 아님).
 
 ## 내 결과와 비교하는 법

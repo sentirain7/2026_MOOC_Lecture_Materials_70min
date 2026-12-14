@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""W13 70분판 새 장 수치 재현(R1 ~ R12) · 덱 그림 데이터.
+"""W13 덱 새 슬라이드 수치 재현(R1 ~ R12) · 덱 그림 데이터.
   python3 docs/extra_calcs.py   (week13 폴더에서 · 격리 환경 mdai · scikit-learn 1.9.1 · seed 42)
   → docs/extra_calcs.json
 scripts/ 는 고치지 않는다 · scripts/common.py 의 load() · metrics() 만 쓴다.
-번호 R1 ~ R12 = W13_DRAFT_v1.md 「새 숫자 · 출처 요약」 표."""
+번호 R1 ~ R12 = 덱을 고칠 때 붙인 새 숫자 번호(목록은 강의자 보관본)."""
 import json, sys, warnings
 from pathlib import Path
 import numpy as np
@@ -190,7 +190,7 @@ def nested(target):
     return {"flat_depth": int(d0), "flat_val": R(v0), "nested_picks": picks, "nested_val": R(np.mean([metrics(a, b)["rmse"] for a, b in zip(ys, ps)]))}
 out["R12"] = {"bulk_modulus": nested("bulk_modulus"), "density": nested("density")}
 
-# 36장 그림: 비노화 조건 평균 · 최소제곱 기울기
+# 슬라이드 36 그림: 비노화 조건 평균 · 최소제곱 기울기
 u = d[d.aging == 0].groupby("T_K").density.mean()
 lu = LinearRegression().fit(u.index.to_numpy(float)[:, None], u.to_numpy())
 out["lsq_unaged"] = {"T": [int(t) for t in u.index], "y": [R(v) for v in u], "slope": R(lu.coef_[0], 7), "intercept": R(lu.intercept_, 5)}

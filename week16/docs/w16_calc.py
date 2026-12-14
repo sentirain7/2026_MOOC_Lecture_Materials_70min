@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""W16 70분판 새 장 계산값 재현 (표준 라이브러리만 · 2026-11-26)
+"""W16 덱 새 슬라이드 계산값 재현 (표준 라이브러리만 · 2026-11-26)
 
-  python3 docs/w70_calc.py          (week16 폴더에서 실행)
+  python3 docs/w16_calc.py          (week16 폴더에서 실행)
 
-덱 새 장(05 · 08 · 10 · 14 · 24 · 25 · 47 · 49 · 50 · 52)의 화면 숫자를 저장소 파일에서 다시 계산한다.
-scripts/ 는 고치지 않는다. 결과는 docs/w70_calc_result.json 에도 쓴다.
+덱 새 슬라이드(05 · 08 · 10 · 14 · 24 · 25 · 47 · 49 · 50 · 52)의 화면 숫자를 저장소 파일에서 다시 계산한다.
+scripts/ 는 고치지 않는다. 결과는 docs/w16_calc_result.json 에도 쓴다.
 """
 import csv, json, math, statistics as st
 from math import comb
@@ -122,5 +122,5 @@ T8 = rows("data/tg_pairs8.csv"); rj = [r for r in T8 if r["group"] == "rejuvenat
 out["52"] = {"exp_order": [r["sample"] for r in sorted(rj, key=lambda r: float(r["exp_K"]))], "md_order": [r["sample"] for r in sorted(rj, key=lambda r: float(r["md_K"]))],
              "diff_range": [round(min(float(r["diff_K"]) for r in rj), 1), round(max(float(r["diff_K"]) for r in rj), 1)]}
 
-json.dump(out, open(W / "docs/w70_calc_result.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
+json.dump(out, open(W / "docs/w16_calc_result.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
 print(json.dumps(out, ensure_ascii=False, indent=1, default=str)[:6000])

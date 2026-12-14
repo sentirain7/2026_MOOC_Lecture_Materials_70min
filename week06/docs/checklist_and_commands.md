@@ -1,6 +1,6 @@
 # week06 보충: v1 덱에서 옮긴 표 · 체크리스트 · 명령 한 줄씩
 
-54분판 덱(v3 · 26장)에 넣지 않은 v1 덱(28장 · `decks/v1/W06_LAMMPS입력과구조생성.html`)의 내용을 전문으로 둔다. 출처는 원본 04주차 덱 장 번호.
+이전 덱(슬라이드 26개)에 넣지 않은 첫 덱(v1 · 슬라이드 28개)의 내용을 전문으로 둔다. 출처는 원본 04주차 덱 슬라이드 번호.
 
 ## 1. 실행 전 검증 체크리스트 6 (원본 04#35)
 1. 원자 수 = Σ(분자 수 × 분자당 원자) · data 헤더와 대조 (톨루엔 50 × 15 = 750)
@@ -56,7 +56,7 @@ mdai 환경(2026-11-08 확인): LAMMPS 22 Jul 2025 Update 6 · 설치 패키지�
 
 강좌 환경 = 저장소 맨 위 `environment.yml` 의 mdai(`conda env create -f environment.yml` · 처음 1회 · `lammps` · `packmol` 포함). LAMMPS 는 이 환경의 `lmp` 를 터미널에서 실행한다(Claude Code 가 `lmp -in …` 을 승인 후 실행하고 log 를 읽는다). 확인 2줄: `lmp -h | grep -A3 "Installed packages"` · `lmp -in in.lj` → `Total wall time`.
 
-이전 덱 5장의 버전 고정 설치 명령(보존 · 2026-11-14 Claude Code 전환 때 덱에서 옮김 · conda-forge 2026-09 확인):
+이전 덱 슬라이드 5 의 버전 고정 설치 명령(보존 · 2026-11-14 Claude Code 전환 때 덱에서 옮김 · conda-forge 2026-09 확인):
 ```bash
 conda create -n mdai -c conda-forge python=3.11 \
   "lammps=2025.07.22=cpu_py311*nompi*" \
@@ -67,5 +67,5 @@ conda activate mdai
 
 (선택) Colab 을 쓸 때: 노트북 01 · 02 의 첫 셀이 Colab 에서만 condacolab 을 깔고 위 고정 판 `lammps` · `packmol` 을 설치한다(약 3분 · 로컬에서는 설치하지 않음). 안내 `../../docs/colab_quickstart.md`.
 
-## 8. 원본 04주차의 프롬프트 장 (04#11 · #12 · #26)
-설치 요청 · 스크립트 요청 프롬프트는 이 강좌에서 P6-1 · P6-2(`../prompts.md`)로 대체했다. 설치 자체는 mdai 환경(W01 57장 설치 순서 · 이 주차 덱 5장 동작 확인 · `environment.yml`)으로 끝나므로 설치 요청 프롬프트는 두지 않는다. `lmp` 를 찾지 못하면 Claude Code 에 원인 · 조치를 묻고 승인 후 실행한다.
+## 8. 원본 04주차의 프롬프트 슬라이드 (04#11 · #12 · #26)
+설치 요청 · 스크립트 요청 프롬프트는 이 강좌에서 P6-1 · P6-2(`../prompts.md`)로 대체했다. 설치 자체는 mdai 환경(W01 슬라이드 57 설치 순서 · 이 주차 덱 슬라이드 5 동작 확인 · `environment.yml`)으로 끝나므로 설치 요청 프롬프트는 두지 않는다. `lmp` 를 찾지 못하면 Claude Code 에 원인 · 조치를 묻고 승인 후 실행한다.

@@ -13,4 +13,4 @@
 | `example_project/` | 이번 주 실행 결과를 제출 형식으로 옮긴 견본(새 값 없음 · `docs/final_project.md`) | 점검 기준 = 위 `checklist.json` |
 
 - 노트북 전체: `python ../run_nb.py notebooks/01_curate_pareto.ipynb notebooks/02_validate_submit.ipynb`(01 약 22 s · 02 약 4 s · 2026-11-26).
-- 덱 70분판 새 장 숫자 재현: `python3 docs/w70_calc.py` → `docs/w70_calc_result.json` 과 같음(2026-11-26 재실행 확인).
+- 덱 새 슬라이드 숫자 재현: `python3 docs/w16_calc.py` → `docs/w16_calc_result.json` 과 같음(2026-11-26 재실행 확인).

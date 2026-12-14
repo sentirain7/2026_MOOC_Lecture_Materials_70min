@@ -5,7 +5,7 @@
   층 1개 = Ca–O 주 층(main layer) 7 Ca + 양쪽 실리케이트 사슬 2개(드라이어케텐 dreierkette · 3개 사면체 반복 = 쌍 사면체 2 + 가교 사면체 1)
   + 층간(interlayer) Ca + 층간 물. 토버모라이트 14 Å: 층간격 14 Å · Ca/Si 0.83(완전 사슬) → 가교 사면체 제거 → Ca/Si ↑ · 층간 Ca 추가 → 1.7(C-S-H 평균).
   밀도 추정은 원본 08주차 덱 · Pellenq 외 2009 범위(2.4~2.6 g/cm³) 안에서 층간 물 수에 비례해 보간 → 「확인 필요」 표시.
-출처: 토버모라이트 층 구조(Hamid 1981 · Bonaccorsi 2005 · 원본 08주차 덱 25장) · C-S-H Ca/Si ≈ 1.7(Richardson 2008).
+출처: 토버모라이트 층 구조(Hamid 1981 · Bonaccorsi 2005 · 원본 08주차 덱 슬라이드 25) · C-S-H Ca/Si ≈ 1.7(Richardson 2008).
 """
 import argparse, json
 def model(ca_si=1.7, water=2.0, repeat=4):

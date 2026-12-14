@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""W05 70분판 덱 새 장 숫자 재현 (2026-11-26 · 덱 05 · 12 · 27 · 28 · 38 · 40 · 42 ~ 44 · 48 · 50장).
+"""W05 덱 숫자 재현 (2026-11-26 · 덱 슬라이드 5 · 12 · 27 · 28 · 38 · 40 · 42 ~ 44 · 48 · 50).
 
 정의는 scripts/md_stats.py 와 같다(블록 SE = 블록 평균의 표본표준편차 / √블록 수 · τ_c = 0.5 + Σ C(1 … 첫 0 교차 앞) · N_eff = n / 2τ_c).
 입력: data/T_series_week03.csv · expected_output/autocorr.csv · ../week06/expected_output/log.toluene
-출력: docs/w05_70min_values.json (덱 화면 숫자와 대조)
-실행: python3 docs/w05_70min_values.py (week05 폴더에서)
-난수: 48장 부트스트랩 = numpy default_rng(시드 1) · 2,000회
+출력: docs/w05_values.json (덱 화면 숫자와 대조)
+실행: python3 docs/w05_values.py (week05 폴더에서)
+난수: 슬라이드 48 부트스트랩 = numpy default_rng(시드 1) · 2,000회
 """
 import json, math
 from pathlib import Path
@@ -94,7 +94,7 @@ def main():
     sa, sb = block_se(a, 50), block_se(b, 50); comb = math.hypot(sa, sb)
     out["50_halves"] = {"mean1": round(float(a.mean()), 1), "se1": round(sa, 1), "mean2": round(float(b.mean()), 1), "se2": round(sb, 1),
                         "diff": round(float(a.mean() - b.mean()), 1), "combined": round(comb, 1), "twice": round(2 * comb, 1)}
-    (HERE / "docs/w05_70min_values.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    (HERE / "docs/w05_values.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
 

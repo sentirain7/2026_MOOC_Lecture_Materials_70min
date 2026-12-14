@@ -2,19 +2,19 @@
 
 사용 환경 · 순서 · 규칙: `../docs/prompt_setup.md` · `../docs/claude_code_quickstart.md`. week02 폴더에서 `claude` 를 열고, 지시 1개 = 대화 1개(주제가 바뀌면 `/clear`). [ ] 안만 바꾼다. 결과 파일 = `out/P2-n_….md` (Claude Code 가 저장 · 강좌 규칙 `../CLAUDE.md`).
 
-## P2-1 · 내 주제의 검색식 (덱 12장) → `out/P2-1_result.md`
+## P2-1 · 내 주제의 검색식 (덱 슬라이드 12) → `out/P2-1_result.md`
 ```text
 내 연구 주제는 [아스팔트 바인더의 수분 손상을 분자동역학으로 다루는 연구]다. 문헌 검색식을 만들어라. ① 개념 블록 4개(재료 · 방법 · 성분/조건 · 물성)로 나누고, 블록 안은 동의어를 OR 로, 블록 사이는 AND 로 묶어라. ② 배제할 유형(리뷰 · 특허 등)은 NOT 으로 한 줄. ③ 연도 하한을 넣어라. ④ 같은 식을 Scopus 문법과 Crossref API 질의 문자열 두 가지로 써라. ⑤ 마지막에 기록 표(검색식 · 실행 날짜 · DB · 결과 건수 · 한계)의 빈 칸을 만들어라. 검색은 아직 실행하지 말고, P2-1 결과로 out/P2-1_result.md 에 저장해라.
 ```
-확인: 블록 사이 AND 만 · 블록 안 OR 동의어 2개 이상 · 기록 표 5칸. 덱 38장 조립기에서 같은 구조로 편수 변화 확인.
+확인: 블록 사이 AND 만 · 블록 안 OR 동의어 2개 이상 · 기록 표 5칸. 덱 슬라이드 38 조립기에서 같은 구조로 편수 변화 확인.
 
-## P2-2 · 노트북 실행 · 오류 조치 (덱 22장) → `out/P2-2_result.md`
+## P2-2 · 노트북 실행 · 오류 조치 (덱 슬라이드 22) → `out/P2-2_result.md`
 ```text
 @notebooks/02_dedup_doi.ipynb 를 실행해라. 내 환경은 [Ubuntu / macOS / Windows WSL2]다. 오류가 나면 ① 어느 셀 · 어느 줄에서 멈췄는지 ② 원인 한 줄 ③ 조치(명령) ④ 다시 확인하는 방법을 표로 보고하고, 조치는 내 승인을 받은 뒤 실행해라. 노트북과 scripts/ 는 고치지 말고 환경 · 경로 · 입력 파일 쪽에서 해결해라. 성공하면 out/dedup_report.json 의 records · unique · duplicates 를 expected_output/ 과 비교해 P2-2 결과로 out/P2-2_result.md 에 저장해라.
 ```
 확인: 승인 창의 명령이 `python ../run_nb.py notebooks/02_dedup_doi.ipynb` 인지 보고 승인 → `out/dedup_report.json` 의 `"unique": 267` · `"duplicates": 267` 이 `expected_output/` 과 일치. 오류 조치도 승인한 뒤에만 실행된다. 그래도 안 되면 `expected_output/dedup_report.json` 을 `out/` 에 복사하고 W03.
 
-## P2-3 · DOI + 초록 → 논문 노트 → 강좌 볼트 (덱 59장) → `../loop/vault/papers/<citekey>.md` · `out/P2-3_result.md`
+## P2-3 · DOI + 초록 → 논문 노트 → 강좌 볼트 (덱 슬라이드 59) → `../loop/vault/papers/<citekey>.md` · `out/P2-3_result.md`
 ```text
 아래 논문의 노트를 @../loop/vault/templates/논문노트.md 템플릿 그대로 작성해라(제목 · 연도 · 학술지 = @data/md_corpus_267.csv 의 같은 DOI 행). 보고 물성 = 물성 · 값 · 단위 · 조건 · 근거 다섯 칸 · 연결 = 템플릿 링크 3개 + 관련 개념 [[ ]] 2개. citekey = 첫 저자 성 + 연도 + 제목 첫 단어(소문자). 초록에 없는 값은 「미기재」로 두고 지어내지 마라. loop_role 은 none(표적 여부는 W18). ../loop/vault/papers/<citekey>.md 로 저장하고(같은 이름이 있으면 먼저 알려라), python ../loop/scripts/lit_extract.py 로 표적이 그대로인지 확인해 out/P2-3_result.md 에 요약해라.
 
