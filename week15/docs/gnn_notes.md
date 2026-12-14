@@ -38,7 +38,7 @@ m_v⁽ˡ⁾ = Σ_{u∈N(v)} M(h_u⁽ˡ⁾, e_uv) · h_v⁽ˡ⁺¹⁾ = U(h_v⁽�
 ## §6 트리 모델용 32 특징 (10주차 #15)
 sum X = Σ_s n_s X_s · mean X = sum X / N_frag · std X = √(Σ_s n_s (X_s − mean X)² / N_frag) · 기술자 10 × {mean, sum, std} + {N_frag, T} = 32
 - 두 경로를 함께 두는 이유: 트리 = 기준선 · 새 모델은 challenger 로 학습 → holdout 이 champion 보다 높을 때만 승격
-- 실측: 벌크 165건 V7 밀도 challenger holdout RMSE 0.0078 (계획서 §9 · 1차 structural_challenger)
+- 실측: 벌크 165건 V7 밀도 challenger holdout RMSE 0.0078 (참고 사례 · 연구 플랫폼 1차 실행 · structural_challenger)
 
 ## §7 MD 데이터 → 학습 행 · 풀링 (10주차 #17 · #18)
 - 입력 = 설계 단계에 아는 값(조성 · 온도 · 분자 구조) · 라벨 = MD 출력(밀도 · CED) · 실험 ID 로 결합
@@ -71,7 +71,7 @@ for epoch in range(200):
 
 ## §9 검증 (10주차 #20 · COMID comid_reliability.md)
 - 소재 홀드아웃 · 다중 시드(평균 ± 표준편차) · 데이터 충분성: 밀도 · CED 는 수백 건에서 R² 0.97 전후 수렴 · bulk · E_inter 0.8 전후 정체
-- 힘장 혼합 밀도 holdout RMSE: GAFF2 만 0.0085 · 혼합 0.0109 (계획서 §9 2차 스토어 학습 · #15 의 0.0078 과 실행 다름)
+- 힘장 혼합 밀도 holdout RMSE: GAFF2 만 0.0085 · 혼합 0.0109 (참고 사례 · 연구 플랫폼 2차 스토어 학습 · #15 의 0.0078 과 실행 다름)
 - LOGO R²: 밀도 0.976 · CED 0.974 · Bulk 0.785 · E_inter 0.845
 - 학습곡선(group CV R²): 밀도 0.006 (97) → 0.976 (485) · CED 0.286 (94) → 0.968 (470) · Bulk 0.224 → 0.788 · E_inter 0.056 → 0.822
 

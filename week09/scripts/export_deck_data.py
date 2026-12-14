@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """export_deck_data.py — out/ 의 결과를 덱(W09_물성산출.html)의 `var W09 = /*__DATA__*/{...}` 에 넣는다 · expected_output 갱신.
-  python3 scripts/export_deck_data.py [--deck ../../decks/W09_물성산출.html]
+  python3 scripts/export_deck_data.py [--deck slides/W09_물성산출.html]
 """
 import argparse, csv, json, re, shutil
 from pathlib import Path
@@ -11,7 +11,7 @@ def sub(arr, n=300):
     arr = list(arr); k = max(1, len(arr) // n); return arr[::k]
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--deck", default=str(ROOT.parents[1] / "decks/W09_물성산출.html")); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--deck", default=str(ROOT / "slides/W09_물성산출.html" if (ROOT / "slides/W09_물성산출.html").exists() else ROOT.parents[1] / "decks/W09_물성산출.html")); a = ap.parse_args()
     out = ROOT / "out"; J = lambda n: json.loads((out / n).read_text(encoding="utf-8"))
     dens = J("density.json"); ced = J("ced.json"); gk = J("viscosity_gk.json"); tg = J("tg.json"); summ = J("summary.json")
     ser = np.loadtxt(out / "density_series.csv", delimiter=",", skiprows=1)

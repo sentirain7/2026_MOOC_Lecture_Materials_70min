@@ -27,7 +27,7 @@ data = {'log': J('features_log.json'), 'metrics': J('train_metrics.json'), 'boos
 json.dump(data, open(OUT / 'deck_data.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('deck_data.json', round((OUT / 'deck_data.json').stat().st_size / 1024, 1), 'KB')
 
-# 덱에 주입: decks/W14_표현자와대리모델.html 의 var W14 = … ; 자리
+# 덱에 주입: 덱 원본(W14_표현자와대리모델.html)의 var W14 = … ; 자리 · 원본 폴더가 없으면(학생 저장소) 건너뜀
 import re
 DECK = ROOT.parents[1] / 'decks' / 'W14_표현자와대리모델.html'
 if DECK.exists():

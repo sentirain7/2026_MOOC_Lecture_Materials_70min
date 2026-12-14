@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """out/*.json → 덱이 읽는 W15 데이터(JS 한 줄). 덱 수치는 전부 이 파일을 거친다.
-  python3 scripts/export_deck_data.py [--inject ../../decks/W15_신경망그래프불확실성.html]"""
+  python3 scripts/export_deck_data.py [--inject slides/W15_신경망그래프불확실성.html]"""
 import argparse, csv, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); O = lambda f: os.path.join(ROOT, 'out', f)
 
