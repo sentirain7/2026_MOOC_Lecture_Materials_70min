@@ -21,6 +21,6 @@ scripts/reaxff_input.py 를 --steps [2000] --packmol packmol --lmp lmp 로 실�
 ## P12-3 · C-S-H 층 모델 Ca/Si 바꾸기 (덱 슬라이드 43) → `out/P12-3_result.md`
 Claude Code 가 실행하는 명령(승인 후): `python3 scripts/csh_layer_model.py --ca-si [1.0] --json out/csh_1.0.json` · `--ca-si [1.7] --json out/csh_1.7.json` (층간 물 기본 `--water 2`).
 ```text
-scripts/csh_layer_model.py 를 Ca/Si [1.0] 과 [1.7] 로 한 번씩 실행해(--ca-si · --json out/csh_1.0.json · out/csh_1.7.json) C-S-H 층상 개념 모델 요약을 읽어라. 두 경우에 대해 ① 가교 사면체 제거 수 · 평균 사슬 길이 · 층간 Ca · 층간 물 수를 비교 표로 쓰고 ② Ca/Si 와 층간 물이 탄성계수에 미치는 방향(증가/감소)을 토버모라이트 → C-S-H 문헌(원본 08주차 슬라이드 25 · 나노압입 대조)에 근거해 한 줄씩 쓰되, 수치 예측은 하지 말고 「W09 탄성 상수 계산으로 확인」이라고 적어라. ③ 이 모델이 결정 좌표가 아니라 구성 단위 수 모델이라는 한계를 한 줄로 써라. @expected_output/csh_model_1.0.json · csh_model_1.7.json 과 비교하고, 결과는 out/P12-3_result.md 로 저장해라.
+scripts/csh_layer_model.py 를 Ca/Si [1.0] 과 [1.7] 로 한 번씩 실행해(--ca-si · --json out/csh_1.0.json · out/csh_1.7.json) C-S-H 층상 개념 모델 요약을 읽어라. 두 경우에 대해 ① 가교 사면체 제거 수 · 평균 사슬 길이 · 층간 Ca · 층간 물 수를 비교 표로 쓰고 ② Ca/Si 와 층간 물이 탄성계수에 미치는 방향(증가/감소)을 토버모라이트 → C-S-H 문헌(나노압입 대조)에 근거해 한 줄씩 쓰되, 수치 예측은 하지 말고 「W09 탄성 상수 계산으로 확인」이라고 적어라. ③ 이 모델이 결정 좌표가 아니라 구성 단위 수 모델이라는 한계를 한 줄로 써라. @expected_output/csh_model_1.0.json · csh_model_1.7.json 과 비교하고, 결과는 out/P12-3_result.md 로 저장해라.
 ```
 기대 답: 표 1개(두 열 · 스크립트 출력 = Ca/Si 1.0 ↔ 1.706 · 가교 사면체 제거 0 ↔ 7(남은 가교 8 ↔ 1 / 8) · 평균 사슬 길이 12 ↔ 2.1 · 층간 Ca 9 ↔ 14 · 층간 물 24 ↔ 17) · 방향 2줄 · 한계 1줄. 확인: 탄성계수 수치를 지어내지 않았는가 · 「확인 필요」 가 유지되는가.

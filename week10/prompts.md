@@ -16,7 +16,7 @@ W_mech 를 expected_output/dry/wsep.json 과 비교하고 out/P10-1_result.md �
 ## P10-2 · 건조 · 습윤 비교표 · ER 정의 (덱 슬라이드 45) → `out/P10-2_result.md`
 지시문이 실행하는 명령(습윤 셀): `python3 scripts/pull_test.py --water 10 --tag wet` (셀 = `data/wet_final.data` · 저장소 제공 · 없거나 새로 만들려면 `--build`) → `work_of_separation.py out/wet/pull.csv --smooth 15` → `fracture_mode.py out/wet/pull.dump` (건조도 `fracture_mode.py out/dry/pull.dump` 까지).
 ```text
-습윤 셀(--water 10 --tag wet)로 scripts/pull_test.py → work_of_separation.py(--smooth 15) → fracture_mode.py 를 실행하고(건조 dry 도 fracture_mode 까지) out/dry · out/wet 의 wsep.json · fracture.json 4개를 읽어라. ① 비교표(열: 조건 · 원자 수 · σ_peak MPa · W_mech mJ/m² · 파괴 모드 · 노출률 e · 규약 · 속도 · 시드 수)를 만들고 ② 에너지비를 정의 ② 보존비 W_wet/W_dry 로 계산하되 정의 ①(W_adh/W_deb)은 W_deb 가 없으니 「미정」으로 두고 ③ 시드가 1개씩이므로 「유의한 차이」라는 말을 쓰지 말고 다음 실행에 필요한 시드 수를 슬라이드 54 기준(스크리닝 3 · 확정 5)으로 적어라. 수치는 파일에 있는 값만 쓴다.
+습윤 셀(--water 10 --tag wet)로 scripts/pull_test.py → work_of_separation.py(--smooth 15) → fracture_mode.py 를 실행하고(건조 dry 도 fracture_mode 까지) out/dry · out/wet 의 wsep.json · fracture.json 4개를 읽어라. ① 비교표(열: 조건 · 원자 수 · σ_peak MPa · W_mech mJ/m² · 파괴 모드 · 노출률 e · 규약 · 속도 · 시드 수)를 만들고 ② 에너지비를 정의 ② 보존비 W_wet/W_dry 로 계산하되 정의 ①(W_adh/W_deb)은 W_deb 가 없으니 「미정」으로 두고 ③ 시드가 1개씩이므로 「유의한 차이」라는 말을 쓰지 말고 다음 실행에 필요한 시드 수를 기준(스크리닝 3 · 확정 5)에 맞춰 적어라. 수치는 파일에 있는 값만 쓴다.
 
 W_mech 를 expected_output 과 비교하고 out/P10-2_result.md 로 저장해라.
 ```
@@ -24,7 +24,7 @@ W_mech 를 expected_output 과 비교하고 out/P10-2_result.md 로 저장해라
 
 ## P10-3 · 파괴 모드 판정 · 보고 문단 (덱 슬라이드 55) → `out/P10-3_result.md`
 ```text
-python3 scripts/fracture_mode.py 를 out/dry/pull.dump · out/wet/pull.dump 에 차례로 실행하고, 건조 · 습윤의 분리일(@out/dry/wsep.json · @out/wet/wsep.json)과 파괴 모드 판정(fracture.json)을 읽어라. 슬라이드 54 의 보고 형식으로 한 문단을 써라: ① 조건마다 「W_sep = 값 ± CI (n) · 규약 · 단면 · 속도 · 힘장 · 평형/생산 길이」 한 줄씩 · 시드가 1개면 CI 를 「미정(n = 1)」 으로 ② 파괴 모드를 e · t_res · 임계(50 % · z1)로 설명 ③ 두 조건의 차이는 「유의성 미정」 으로 적고 ④ 다음 실행 계획(시드 3개 · 속도 10배 낮춤 · 석영 표면 수산화 적용)을 세 줄로 써라. 파일에 없는 수치는 쓰지 마라.
+python3 scripts/fracture_mode.py 를 out/dry/pull.dump · out/wet/pull.dump 에 차례로 실행하고, 건조 · 습윤의 분리일(@out/dry/wsep.json · @out/wet/wsep.json)과 파괴 모드 판정(fracture.json)을 읽어라. 다음 보고 형식으로 한 문단을 써라: ① 조건마다 「W_sep = 값 ± CI (n) · 규약 · 단면 · 속도 · 힘장 · 평형/생산 길이」 한 줄씩 · 시드가 1개면 CI 를 「미정(n = 1)」 으로 ② 파괴 모드를 e · t_res · 임계(50 % · z1)로 설명 ③ 두 조건의 차이는 「유의성 미정」 으로 적고 ④ 다음 실행 계획(시드 3개 · 속도 10배 낮춤 · 석영 표면 수산화 적용)을 세 줄로 써라. 파일에 없는 수치는 쓰지 마라.
 
 mode 를 expected_output/{dry,wet}/fracture.json 과 비교하고 out/P10-3_result.md 로 저장해라.
 ```
