@@ -4,7 +4,7 @@
 
 ## P9-1 · 로그 → density.json → 보고 문장 (덱 슬라이드 11) → `out/P9-1_result.md`
 ```text
-python3 scripts/density_from_log.py out/prod/log.prod 를 실행하고(로그가 없으면 expected_output/prod/log.prod 를 out/prod/ 로 복사) @out/density.json 과 로그의 thermo 머리줄(Step 줄)을 읽어라. ① 내 로그의 밀도 열 이름이 [Density] 와 다르면 --col 인수를 무엇으로 줘야 하는지 ② 전반 · 후반 차(half_diff_pct)와 블록 SE 로 수렴 여부를 판정한 근거 ③ 보고 문장 1개(「ρ = 평균 ± SE g/cm³ · n 스텝 중 뒤 70 % · 수렴 여부」) ④ 수렴 전이면 다음 실행 길이 제안(2 ns 기준)을 표로 써라. JSON 에 없는 값은 지어내지 마라.
+python3 scripts/density_from_log.py out/prod/log.prod 를 실행하고(out/prod/ 가 없으면 expected_output/prod/ 의 파일 3개(log.prod · nvt_final.data · stress.txt)를 out/prod/ 로 복사) @out/density.json 과 로그의 thermo 머리줄(Step 줄)을 읽어라. ① 내 로그의 밀도 열 이름이 [Density] 와 다르면 --col 인수를 무엇으로 줘야 하는지 ② 전반 · 후반 차(half_diff_pct)와 블록 SE 로 수렴 여부를 판정한 근거 ③ 보고 문장 1개(「ρ = 평균 ± SE g/cm³ · n 스텝 중 뒤 70 % · 수렴 여부」) ④ 수렴 전이면 다음 실행 길이 제안(2 ns 기준)을 표로 써라. JSON 에 없는 값은 지어내지 마라.
 
 mean · block_se 를 expected_output/density.json 과 비교하고 out/P9-1_result.md 로 저장해라.
 ```
@@ -12,7 +12,7 @@ mean · block_se 를 expected_output/density.json 과 비교하고 out/P9-1_resu
 
 ## P9-2 · ced.json → 두 경로 차이 점검 표 (덱 슬라이드 32) → `out/P9-2_result.md`
 ```text
-python3 scripts/ced_method_ab.py out/prod/nvt_final.data out/prod/log.prod --lmp lmp --gas-steps 20000 을 실행하고 @out/ced.json 을 읽어라(Method A 직접 · Method B 간접 차감 · δ · 차이 %). lmp 가 없으면 실행하지 말고 expected_output/ced.json 을 읽어라. ① 두 값의 차이가 10 % 를 넘는지 ② 넘는다면 원인 후보를 점검 순서대로(분자 안/사이 분리 설정 · 기상 표본 수 · 기상 상자 크기 대 컷오프 · 꼬리 보정 · PPPM 유무 · 밀도 수렴 여부) 표로 ③ 데이터셋 전체에서 어느 방식을 고정할지와 그 이유 1줄 ④ 보고 문장(「CED_B = … MJ/m³ · δ = … · 수렴 여부」)을 써라. JSON 에 없는 값은 지어내지 마라.
+python3 scripts/ced_method_ab.py out/prod/nvt_final.data out/prod/log.prod --lmp lmp --gas-steps 20000 을 실행하고 @out/ced.json 을 읽어라(Method A 직접 · Method B 간접 차감 · δ · 차이 %). out/prod/nvt_final.data 가 없으면 expected_output/prod/ 의 파일을 out/prod/ 로 먼저 복사해라. lmp 가 없으면 실행하지 말고 expected_output/ced.json 을 읽어라. ① 두 값의 차이가 10 % 를 넘는지 ② 넘는다면 원인 후보를 점검 순서대로(분자 안/사이 분리 설정 · 기상 표본 수 · 기상 상자 크기 대 컷오프 · 꼬리 보정 · PPPM 유무 · 밀도 수렴 여부) 표로 ③ 데이터셋 전체에서 어느 방식을 고정할지와 그 이유 1줄 ④ 보고 문장(「CED_B = … MJ/m³ · δ = … · 수렴 여부」)을 써라. JSON 에 없는 값은 지어내지 마라.
 
 diff_pct 를 expected_output/ced.json 과 비교하고 out/P9-2_result.md 로 저장해라.
 ```

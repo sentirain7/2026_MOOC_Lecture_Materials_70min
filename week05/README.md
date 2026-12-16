@@ -17,7 +17,7 @@
    - 이전 주차 산출물
      - W03 온도 시계열 → P5-1 입력. 내 파일 = `../week03/out/lj_energy.csv`(W03 제출 파일 · Δt 1 fs · 1,001행 · 251행이면 W03 노트북 02 마지막 셀이 덮어쓴 것이라 W03 README 2 의 「주의」대로 다시 만든다). 없으면 이 폴더의 `data/T_series_week03.csv`(= `week03/expected_output/lj_energy.csv` 사본 · 같은 열)를 그대로 쓴다.
      - W04 힘장 설정(P4-3 결과)은 이번 실습에서 쓰지 않는다. 덱 슬라이드 2 「W04 힘장 설정 고정」 = W06 in 파일에서 그대로 쓴다는 뜻.
-     - LAMMPS 로그(P5-2 판별 표용): W05 시점에는 내 로그가 없는 것이 정상이다. 아래 2 의 「로그가 없을 때」를 따른다.
+     - LAMMPS 로그(P5-2 판별 표용): W05 시점에는 내 로그가 없는 것이 정상이다. P5-2 의 로그 대괄호 기본값이 저장소의 톨루엔 기준 로그라 그대로 붙여 넣으면 된다.
 1. **폴더 열기** · 터미널 → `conda activate mdai` → `cd 2026_MOOC_Lecture_Materials_70min/week05` → `claude`. 저장소 맨 위 `CLAUDE.md`(강좌 규칙)를 Claude Code 가 자동으로 읽는다.
 2. **지시 붙여 넣기** · 덱 지시 상자 「복사」 또는 `prompts.md` · [ ] 안만 바꾼다 · 지시 1개 = 대화 1개(주제가 바뀌면 `/clear`)
 
@@ -27,7 +27,7 @@
    | ② | 슬라이드 11 · 16 · 20 · 53 · 54 · 57 | P5-2 (`prompts.md` P5-2) | `python ../run_nb.py notebooks/01_thermostats.ipynb`(약 2분) → 조절기별 σ_T 를 `expected_output/` 과 비교 → 로그의 세 질문(깨진 시점 · T · E 상승 · NVE 재현) · 실패 4유형 · 조치 명령 표(제안만) | `thermostat_sigma.csv` · `T_none.csv` · `T_rescale.csv` · `T_berendsen.csv` · `T_langevin.csv` · `thermostats.png` · `P5-2_result.md` |
 
    - 내 W03 파일을 쓰려면 P5-1 의 [@data/T_series_week03.csv] 를 [@../week03/out/lj_energy.csv] 로 바꾼다(열 [step, T_K] 같음).
-   - 로그가 없을 때: P5-2 의 [@path/to/log.lammps] 부분을 지우고 요동 표만 받는다(W06 이후 내 로그로 다시). 판별 표를 연습하려면 W06 기준 결과 로그 `@../week06/expected_output/log.toluene`(톨루엔 50분자 · 끝까지 돈 로그 · 덱 슬라이드 27 압력 그림의 원본)을 지정하고 설정 대괄호를 그 로그 값으로 바꾼다(자세히 = `prompts.md` P5-2). 덱 슬라이드 57 판별 표의 「step 3,200 · 온도 급상승」 줄은 형식 예시다.
+   - 로그: P5-2 의 기본 로그는 W06 기준 결과 로그 `../week06/expected_output/log.toluene`(톨루엔 50분자 · 끝까지 돈 로그)이고 설정 대괄호도 그 로그 값이다. 정상 종료한 로그라 「깨진 시점 없음」이 맞는 답이다. 내 로그가 생기면 로그 경로와 설정 대괄호를 바꾼다. 판별 표의 「step 3,200 · 온도 급상승」 줄은 형식 예시다.
    - 노트북만 먼저 보려면 「`@notebooks/01_thermostats.ipynb` 를 실행하고 결과를 요약해」 처럼 지시한다. 노트북 01: LJ 유체 64입자 · rescale · Berendsen · Langevin 각 2,000스텝 → σ_T 표(약 2분 · 격리 mdai 실측 약 5 s). 노트북 02: W03 온도 시계열 → t_eq · 블록 SE(b) · C(τ) · τ_c · N_eff(10초 · 실측 약 3 s).
    - 노트북은 Claude Code 가 week05 폴더 기준 경로로 `python ../run_nb.py notebooks/<이름>.ipynb` 로 실행한다. 출력이 노트북에 저장되어 JupyterLab 으로 그림을 확인할 수 있다.
 3. **승인** · 명령 실행 · 파일 생성 전에 승인 창이 뜬다. 무엇을 실행하고 어느 경로에 쓰는지 읽고 승인한다.

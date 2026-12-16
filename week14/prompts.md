@@ -3,11 +3,12 @@
 사용 환경 · 순서 · 규칙: `../docs/prompt_setup.md` · `../docs/claude_code_quickstart.md` (W01 슬라이드 54). 실습 전체 순서(준비물 → 제출) = `README.md` 「실습 기본 순서」. 터미널 → `conda activate mdai` → `cd week14` → `claude` → 아래 지시를 복사해 붙여 넣고 [ ] 안만 바꾼다(지시 1개 = 대화 1개 · 주제가 바뀌면 `/clear`). 파일은 붙여 넣지 않는다 · Claude Code 가 `@경로` 와 실행 결과를 직접 읽는다. 명령 실행 · 파일 수정은 승인 창에서 확인 후 승인. 결과 파일 = `out/P14-n_result.md` (Claude Code 가 저장). 수치의 「확인 필요」 표시는 지우지 않는다. JSON · CSV 에 없는 값은 지어내지 않는다. `scripts/` 는 고치지 않는다(변형은 `out/` 아래 새 파일).
 
 ## P14-1 · 기술자 표 · 학습 표 features.csv · 내 분자 1행 (덱 슬라이드 23) → `out/P14-1_result.md`
-Claude Code 가 지시 안에서 실행: `data/sara_molecules.csv` 끝에 내 분자 SMILES 1행 추가(승인) → `python3 scripts/descriptors.py` → `python3 scripts/binder_features.py` → `out/mol_descriptors.csv` · `out/features.csv` (노트북 01 의 앞 두 단계와 같음).
+Claude Code 가 지시 안에서 실행: `data/sara_molecules.csv` 끝에 내 분자 SMILES 1행 추가(승인 · 기본값 1-메틸나프탈렌) → `python3 scripts/descriptors.py` → `python3 scripts/binder_features.py` → `out/mol_descriptors.csv` · `out/features.csv` (노트북 01 의 앞 두 단계와 같음) → 끝에 `git checkout data/sara_molecules.csv` 로 되돌림(승인).
 ```text
-@data/sara_molecules.csv 끝에 내 분자 [SMILES] 1행을 기존 열 형식대로 추가하고, descriptors.py → binder_features.py 를 실행해 out/mol_descriptors.csv 로 ① 내 분자의 n_heavy · O_frac · aro_frac · logP 를 13분자의 분획(포화 · 방향족 · 수지 · 아스팔텐) 평균과 표로 비교해 어느 분획에 가까운지 써라 ② 각 열에 실험 측정법(MS · 원소분석 · ¹³C NMR · SAXS)을 짝지어라 ③ 이 분자를 바인더에 넣을 때 바뀔 바인더 특징 2개와 방향을 써라. 표에 없는 값은 「확인 필요」로 표시하고, out/features.csv 의 행 수 · 그룹 수를 out/features_log.json 과 대조해라.
+@data/sara_molecules.csv 끝에 내 분자 [Cc1cccc2ccccc12] (1-메틸나프탈렌) 1행을 기존 열 형식대로 추가하고, descriptors.py → binder_features.py 를 실행해 out/mol_descriptors.csv 로 ① 내 분자의 n_heavy · O_frac · aro_frac · logP 를 13분자의 분획(포화 · 방향족 · 수지 · 아스팔텐) 평균과 표로 비교해 어느 분획에 가까운지 써라 ② 각 열에 실험 측정법(MS · 원소분석 · ¹³C NMR · SAXS)을 짝지어라 ③ 이 분자를 바인더에 넣을 때 바뀔 바인더 특징 2개와 방향을 써라. 표에 없는 값은 「확인 필요」로 표시하고, out/features.csv 의 행 수 · 그룹 수를 out/features_log.json 과 대조해라. 끝나면 data/sara_molecules.csv 를 git checkout 으로 원래대로 되돌려라(승인 후).
 ```
 기대 결과(AS-Thio 비노화 U ↔ 장기 노화 L · 실행값): n_heavy 52 ↔ 57 · O_frac 0.000 ↔ 0.088 · aro_frac 0.481 ↔ 0.421 · logP 16.10 ↔ 13.49 · TPSA 0.0 ↔ 85.4 Å² · 종횡비 4.40 ↔ 3.56 · 측정법 n_heavy = MS · GPC · O_frac = 원소분석 · aro_frac = ¹³C NMR · 종횡비 = SAXS · logP · TPSA = 계산값(측정법 칸 「확인 필요」). 학습 표 = 672행 × 특징 17 + 목표 변수 4 · 54그룹.
+기본 분자 1-메틸나프탈렌(`Cc1cccc2ccccc12` · 2026-12-16 mdai 실행값): n_heavy 11 · O_frac 0.000 · aro_frac 0.909 · logP 3.15 · MW 142.2. 비노화 분획 평균(n_heavy · O_frac · aro_frac · logP) = 포화 32.5 · 0 · 0 · 11.08 / 방향족 32.5 · 0 · 0.395 · 9.53 / 수지 33.8 · 0.007 · 0.404 · 9.86 / 아스팔텐 53.3 · 0 · 0.486 · 16.09 → 방향족 분획 쪽이지만 그 분획 분자보다 훨씬 작고 방향족 비율이 높은 가벼운 방향족. 내 분자 행은 `out/mol_descriptors.csv` 에만 더해지고 `features.csv` 672행 · 54그룹은 그대로다.
 확인: 표의 각 기술자 열에 측정법 또는 「확인 필요」 가 있는가 · features.csv 의 행 수 672 · 그룹 수 54 가 `features_log.json` 과 같은가.
 
 ## P14-2 · 성능표 · 기준선 비교 · 누수 한 문장 (덱 슬라이드 35) → `out/P14-2_result.md`

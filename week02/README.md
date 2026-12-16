@@ -28,7 +28,7 @@
 | ② | 연습(번호 없음) 「`@notebooks/01_colab_shell_python.ipynb` 를 실행하고 결과를 요약해」 · 셸 명령 6개 · Python 5요소 · CSV 267행 (10분) | 슬라이드 25 | `notebooks/01_colab_shell_python.ipynb` | 노트북 출력 · `out/copy_test.csv` |
 | ③ | **P2-2** 노트북 실행 · 오류 조치 · `norm_doi()` → 서지 파일 2개 합치기(534행) → 중복 제거 → 267편 (10분) | 슬라이드 22 | `notebooks/02_dedup_doi.ipynb` (`scripts/norm_doi.py` 와 같은 계산) | `out/dedup_report.json` · `out/P2-2_result.md` |
 | ④ | 바꿔 보기 「첫 셀 `YEAR_MIN` 을 2023 으로 바꿔 다시 실행」 | 슬라이드 23 | 같은 노트북 | `out/dedup_report.json` (unique 177) · 끝나면 2021 로 되돌려 다시 실행 |
-| ⑤ | **P2-3** DOI + 초록 → 논문 노트 1장 → 강좌 볼트 (loop_role: none) | 슬라이드 59 | `../loop/vault/templates/논문노트.md` · `data/md_corpus_267.csv` · `../loop/scripts/lit_extract.py` | `../loop/vault/papers/<citekey>.md` · `out/P2-3_result.md` |
+| ⑤ | **P2-3** DOI + 초록 → 논문 노트 1장 → 강좌 볼트 (loop_role: none) | 슬라이드 59 | `../loop/vault/templates/논문노트.md` · `data/P2-3_papers.csv`(대상 논문 10편 · 초록은 논문 페이지에서 확보) · `../loop/scripts/lit_extract.py` | `../loop/vault/papers/<citekey>.md` · `out/P2-3_result.md` |
 
 Zotero · Obsidian = 폐루프 ① 문헌 단계 (`docs/zotero_obsidian_loop.md` · 덱 슬라이드 55 · 56). 설명서: `../docs/claude_code_quickstart.md` · `../docs/git_quickstart.md` · `../docs/prompt_setup.md` (Colab 을 쓸 때만: `../docs/colab_quickstart.md`).
 
@@ -76,7 +76,7 @@ week02/
   live/cooccurrence.ipynb                  덱 슬라이드 50 과 같은 계산 (주제 동시출현)
   live/query_builder.ipynb                 덱 슬라이드 38 조립기와 같은 규칙 (공개 267편 태그)
   scripts/norm_doi.py                      노트북 02 와 같은 계산
-  data/md_corpus_267.csv  md_asphalt_literature_2021_2026.csv  md_construction_literature_2021_2026.csv  comid_unified_bibliography.csv
+  data/md_corpus_267.csv  P2-3_papers.csv  md_asphalt_literature_2021_2026.csv  md_construction_literature_2021_2026.csv  comid_unified_bibliography.csv
   docs/literature_map.md                   문헌맵 · 기관 분포 · 공백 분석 · 노벨티 판정 (원본 11주차 #9 · #11 · #12 · #13 · #18)
   docs/scraping_and_extraction.md          자동 수집 · 코퍼스 색인 · 전문 확보 · LLM 추출 · 후보 등록 (원본 11주차 #20 · #22 ~ #27)
   docs/obsidian_template.md                논문 노트 템플릿 (W02 판 · 폐루프 판 = ../loop/vault/templates/논문노트.md)

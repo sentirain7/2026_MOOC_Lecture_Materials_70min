@@ -27,7 +27,7 @@
    | ⑧ | 슬라이드 54 (18-5) | L-8 기준 사례와 같은지 | 파일 비교 | `out/L-8_result.md` |
    | (선택) | 슬라이드 42 (18-4) | L-3 후보 하나를 MD 로(실행 모드) | `python ../mdworkflow/mdwf.py mol` → `ff` → `all --comp naphthalene-1x4=50 --threads 4 --ws out/ws` | `out/ws/` · `out/L-3_result.md` |
    | (선택) | 슬라이드 39 (18-4) | EHVI 로 바꿔 보기 | 기준 파일 읽기 · 설정 제안 | `out/ehvi.yaml` · `out/L-ehvi_result.md` |
-   - 덱에서는 L-4(슬라이드 25)가 L-6(슬라이드 33)보다 앞에 나온다. 관측 0개에서 L-4 를 붙이면 `surrogate.py compare` 가 「관측이 4개 미만 · 초기 설계를 먼저 돌린다」로 멈춘다. 그래서 L-4 는 ⑤ 정지까지 돌린 뒤(관측 12) 붙인다. 라운드 0 뒤(관측 6)에도 돌지만, 그 값은 기준 `model_compare.json`(n 12)과 비교하지 않는다.
+   - 덱에서는 L-4(슬라이드 25)가 L-6(슬라이드 33)보다 앞에 나온다. 관측 0개에서 L-4 를 붙이면 `surrogate.py compare` 가 「관측이 4개 미만 · 초기 설계를 먼저 돌린다」로 멈춘다. 지시가 이때는 실행하지 않고 기준 `model_compare.json` 으로 같은 표를 만들게 하므로 덱 순서대로 붙여도 된다. 실제 비교는 ⑤ 정지까지 돌린 뒤(관측 12) 다시 붙인다. 라운드 0 뒤(관측 6)에도 돌지만, 그 값은 기준 `model_compare.json`(n 12)과 비교하지 않는다.
    - 처음부터 다시 하려면 `../loop/ws/avg_molecule_2target/` 와 `../loop/vault/runs` · `../loop/vault/rounds` 의 생성 파일을 지운다(지우기 전에 승인).
 3. **승인**: 명령 실행 · 파일 저장 승인 창에서 명령 줄(`cd ../loop && python scripts/…` · `--all` · `--mode live` 여부 · `--config`)과 저장 경로(`../loop/ws/…` · `../loop/vault/runs` · `rounds` · `out/`)를 읽고 승인한다. `../loop/scripts/` · `../mdworkflow/mdwf/` · `../loop/config/loop.yaml` · `../loop/vault/papers/` 의 값을 고치자는 요청은 거절한다(설정을 바꿀 때는 `out/` 이나 `config/my.yaml` 같은 새 파일로). `--mode live` 는 후보 1개 약 5분 · 12개 약 1시간이 걸리므로 승인 전에 확인한다.
 4. **결과 위치**: Claude Code 보고서 = `out/L-n_result.md`(week18/out) · 루프 파일 = `../loop/ws/avg_molecule_2target/`(lit_values.csv · lit_targets.json · library.csv · db/loop_results.csv · state.json · model_compare.json) · 볼트 노트 = `../loop/vault/runs/r*_*.md` · `../loop/vault/rounds/round_*.md` · L-3 = `out/ws/` · 대화는 `claude -c` 로 이어서.

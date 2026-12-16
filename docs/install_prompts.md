@@ -42,7 +42,7 @@
 - mdai 가 이미 있으면 지우지 말고 먼저 나에게 알려라
 - 다른 conda 환경은 건드리지 마라
 만든 뒤 conda run -n mdai 로 다음을 확인해 out/I-2_result.md 에 표(프로그램 · 버전 · 확인)로 적어라:
-python · numpy · rdkit · scikit-learn · xgboost · shap · parmed · lmp(lmp -h 의 첫 줄과 Installed packages 에 KSPACE · MOLECULE · OPENMP 가 있는지) · packmol · antechamber · parmchk2 · tleap
+python · numpy · rdkit · scikit-learn · xgboost · shap · parmed · lmp(lmp -h 의 첫 줄과 Installed packages 에 KSPACE · MOLECULE · OPENMP · REAXFF 가 있는지) · packmol · antechamber · parmchk2 · tleap
 실패한 항목은 원인과 조치를 적고, 조치는 내 승인 뒤에만 해라.
 ```
 - 같은 판(버전까지 동일)을 원할 때(Ubuntu · linux-64): `conda create -n mdai --file environment.lock.txt` — 강좌 기준 결과를 만든 그대로
@@ -65,6 +65,7 @@ python · numpy · rdkit · scikit-learn · xgboost · shap · parmed · lmp(lmp
 - macOS(미검증): `brew install --cask zotero` · Windows(미검증): `winget install Zotero.Zotero`
 - Better BibTeX 9.0.77(2026-11-14 최신 확인) · Zotero 7 이상용
 - 강좌 저장소에는 사례 서지 `loop/lit/library.bib` 가 미리 들어 있다(같은 형식 · Crossref 메타데이터로 만듦) → Zotero 없이도 폐루프는 돈다
+- 논문 초록(W02 P2-3): 브라우저 확장 **Zotero Connector** 로 논문 페이지에서 저장하면 초록이 함께 들어온다 · 「식별자로 항목 추가」(DOI)는 Crossref 정보만 가져와 초록이 빠질 수 있다 → 그때는 논문 페이지의 초록을 직접 복사한다 · 대상 논문 목록 = `week02/data/P2-3_papers.csv`(10편 · 원문 무료 열람)
 
 ## I-4 · Obsidian + 강좌 볼트
 

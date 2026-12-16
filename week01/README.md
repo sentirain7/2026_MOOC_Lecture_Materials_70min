@@ -21,7 +21,7 @@
 | Claude Code | 유료 요금제(Pro 이상) 또는 Console(API) 계정 · 무료 요금제 불가 · 설치 · 로그인: `../docs/claude_code_quickstart.md` (덱 슬라이드 55) |
 | 터미널 · conda | 강좌 환경 `mdai` (`../environment.yml`) · 손으로 설치하는 것은 Claude Code 하나 · conda · mdai 는 설치 지시 I-1 · I-2 · 전체 점검 I-5 (`../docs/install_prompts.md` · 덱 슬라이드 57) |
 | 운영체제 | macOS · Linux · Windows 는 WSL2 Ubuntu 권장 (덱 슬라이드 56) |
-| 이전 주차 산출물 | 없음 (첫 주차) · 이번 주 결과(`P1-1_result.md` · `setup_report.json`)가 W02 의 입력이 된다 (덱 슬라이드 62) |
+| 이전 주차 산출물 | 없음 (첫 주차) · 이번 주 결과는 W02 에서 각각 따로 쓰인다: `P1-1_result.md` 의 표 → W02 P2-1 검색식 블록 · `setup_report.json` → W02 실행 환경 확인 (덱 슬라이드 62) · P1-1 과 P1-2 는 서로의 결과를 쓰지 않으므로 순서를 바꿔도 된다 |
 
 ### 2. 폴더 열기 (매번 · 덱 슬라이드 54)
 터미널 → `conda activate mdai` → `cd week01` → `claude` (처음이면 로그인). 저장소 맨 위 `CLAUDE.md`(강좌 규칙)를 Claude Code 가 자동으로 읽는다.

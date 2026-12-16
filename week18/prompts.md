@@ -30,7 +30,7 @@
 
 ## L-4 · 대리모델 고르기 (덱 슬라이드 25 · W13 · W14 · W15) → `out/L-4_result.md`
 ```text
-../loop 폴더에서 python scripts/surrogate.py compare 로 gp · rf · xgb 를 단일 제외 교차검증해라(관측 4개 미만이면 L-6 을 먼저). 모델별 밀도 · CED 의 RMSE 와 1σ 포함 비율을 표로 적고, 지금 관측 수에서 쓸 모델을 근거 두 줄과 함께 제안만 해라(../loop/config/loop.yaml 은 바꾸지 마라). 관측 12개면 @../loop/expected_output/avg_molecule_2target/model_compare.json 과 비교해라. → out/L-4_result.md
+../loop 폴더에서 python scripts/surrogate.py compare 로 gp · rf · xgb 를 단일 제외 교차검증해라(관측이 4개 미만이면 실행하지 말고 @../loop/expected_output/avg_molecule_2target/model_compare.json 으로 같은 표를 만들고, 라운드를 끝까지 돌린 뒤 다시 실행해 비교해라). 모델별 밀도 · CED 의 RMSE 와 1σ 포함 비율을 표로 적고, 지금 관측 수에서 쓸 모델을 근거 두 줄과 함께 제안만 해라(../loop/config/loop.yaml 은 바꾸지 마라). 관측 12개면 @../loop/expected_output/avg_molecule_2target/model_compare.json 과 비교해라. → out/L-4_result.md
 ```
 확인(관측 12): gp 밀도 0.0630 · 0.33 / CED 33.2 · 0.50 · rf 0.0607 · 0.58 / 27.9 · 0.75 · xgb 0.0652 · 0.00 / 33.1 · 0.17 → 1σ 포함 비율이 0.68 에 가장 가까운 모델 = rf. 관측 0개면 「관측이 4개 미만 · 초기 설계를 먼저 돌린다」로 멈춘다. 이 기준값은 관측 12개일 때만 비교한다.
 

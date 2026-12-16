@@ -12,7 +12,7 @@
 0. **준비물**
    - 환경 `mdai`(RDKit · XGBoost · SHAP · scikit-learn · pandas 포함 · `../environment.yml` · 잠금 파일 `../environment.lock.txt` · XGBoost 3.2.0 · SHAP 0.51.0 고정) · Claude Code · 설치 · 조작 = `../docs/claude_code_quickstart.md`
    - 이전 주차 산출물: 파일로 받는 것은 없다. W11 13분자 SMILES 와 노화 변이(32분자)는 이미 `data/sara_molecules.csv` 에 있다. W13 분할 · 누수 · 지표는 개념으로 잇는다(덱 슬라이드 31).
-   - 내 분자 SMILES 1개(P14-1 · 없으면 기존 AS-Thio 비노화 U ↔ 장기 노화 L 비교만 한다)
+   - 내 분자 SMILES 1개(P14-1 · 기본값 = 1-메틸나프탈렌 `Cc1cccc2ccccc12` · 지시 끝에 `data/sara_molecules.csv` 를 `git checkout` 으로 되돌린다)
 1. **폴더 열기**: 터미널 → `conda activate mdai` → `cd 2026_MOOC_Lecture_Materials_70min/week14` → `claude`. 강좌 규칙 `../CLAUDE.md` 가 자동 적용된다.
 2. **지시 붙여 넣기**: 덱 「만들어 보기」 장의 지시 상자(= `prompts.md` 같은 번호)를 붙여 넣고 [ ] 안만 바꾼다. 사용법 = `../docs/prompt_setup.md`(W01 슬라이드 54).
    | 순서 | 덱 장 | 지시 | Claude Code 가 실행하는 것 | 결과 (`out/`) |

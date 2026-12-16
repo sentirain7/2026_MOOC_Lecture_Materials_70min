@@ -14,7 +14,7 @@
 - **환경** conda `mdai` · RDKit · AmberTools(antechamber · parmchk2 · sqm)가 들어 있다(`../environment.yml`). W01 P1-2 결과 `../week01/out/setup_report.json` 이 ok 인지 확인.
 - **이전 주차 산출물** W03 P3-2 결과 `../week03/out/P3-2_result.md`: 내 분자 SMILES(P4-1 의 `--smiles`) · 톨루엔 원자 15 · 결합 15 · 각 24 · 이면각 30(덱 슬라이드 22 에서 대조 · P4-1 결과의 결합 · 각 · 이면각 개수와 같다).
 - **노트북** 01 · 02 는 W03 결과 없이 독립 실행된다(덱 슬라이드 2).
-- **MD 워크플로우** `../mdworkflow`(지시문 M-1 · M-2 · `../mdworkflow/README.md`). P4-1 은 ① mol · ② ff 단계만 쓴다.
+- **MD 워크플로우** `../mdworkflow`(설명 = `../mdworkflow/README.md`). P4-1 은 ① mol · ② ff 단계만 쓴다.
 
 ### 2. 폴더 열기 (매번)
 터미널 → `conda activate mdai` → `cd 2026_MOOC_Lecture_Materials_70min/week04` → `claude`. 위 폴더의 강좌 규칙 `../CLAUDE.md` 가 자동으로 읽힌다. 설명서: `../docs/claude_code_quickstart.md` · `../docs/prompt_setup.md`.
@@ -87,7 +87,7 @@
 - [ ] 퀴즈 5문항 (`quiz.md`) · 평가문항 10문항은 따로
 
 ## 못 끝냈다면
-`expected_output/` 과 대조하고 W05 로 간다. W05 는 이 폴더의 파일을 읽지 않는다. P4-1 의 힘장 파일 `../mdworkflow/ws/ff/Toluene_gaff2.json` 은 W06 MD 워크플로우 build(M-3)가 쓴다. 못 만들었으면 W06 전에 `python ../mdworkflow/mdwf.py mol Toluene` → `python ../mdworkflow/mdwf.py ff Toluene` 을 돌린다(W06 README · 이 폴더의 `data/Toluene_gaff2.json` 은 형식이 달라 대신 쓸 수 없다).
+`expected_output/` 과 대조하고 W05 로 간다. W05 는 이 폴더의 파일을 읽지 않는다. P4-1 의 힘장 파일 `../mdworkflow/ws/ff/Toluene_gaff2.json` 은 MD 워크플로우 build 단계(W06 의 선택 연결)가 같은 작업 폴더에서 쓴다. 못 만들었으면 W06 전에 `python ../mdworkflow/mdwf.py mol Toluene` → `python ../mdworkflow/mdwf.py ff Toluene` 을 돌린다(W06 README · 이 폴더의 `data/Toluene_gaff2.json` 은 형식이 달라 대신 쓸 수 없다).
 
 ## 폴더
 ```

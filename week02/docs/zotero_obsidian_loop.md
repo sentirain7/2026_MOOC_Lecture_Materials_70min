@@ -59,6 +59,7 @@ lit_values.csv (값 · 단위 · 조건 · citekey) → lit_targets.json = 표�
 - 바인더는 증발하지 않아 CED 를 직접 잴 수 없다 → 용해도 시험값(Hansen δt)과 MD 문헌값을 함께 썼다(`../../loop/README.md` 표적 절)
 
 ## 5. P2-3 과 표적
+- 초록 확보: 대상 논문 목록 `../data/P2-3_papers.csv`(10편 · DOI · citekey · 첫 저자 · 원문 열람) · 초록은 논문 페이지에서 복사하거나 Zotero Connector 로 저장한 항목에서 복사한다(DOI 로만 추가한 항목은 초록이 빠질 수 있음) · 노트의 요약 · 계 칸은 붙여 넣은 초록에 따라 달라지므로 확인은 형식 · 「미기재」 · 표적 불변으로 한다
 - P2-3 의 새 노트는 `loop_role: none` 으로 둔다 → `lit_extract.py` 를 다시 돌려도 표적은 밀도 1.018 · CED 354.2 그대로 · 폐루프 재생 모드의 기준 경로(`loop/expected_output/`)도 그대로
 - 새 노트를 표적에 넣으려면(W18 · 내 문제로 바꾸기): 실측값 · 조건(25 °C 또는 298 K) · 근거(표 · 쪽)를 확인한 뒤 `loop_role: target` → `lit_extract.py` → 바뀐 표적으로 루프를 처음부터
 

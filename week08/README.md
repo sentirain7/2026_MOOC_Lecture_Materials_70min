@@ -17,7 +17,7 @@
 ## 실습 순서 (Claude Code · `../docs/claude_code_quickstart.md` · W01 슬라이드 54)
 0. **준비물**: conda 환경 `mdai`(Python 3.12 · LAMMPS 22 Jul 2025 `lmp` · Packmol `packmol` · numpy 포함 · `../environment.yml`). 이전 주차에 내가 만든 산출물은 필요 없다. 다만 스크립트가 같은 저장소의 `../week04/data/`(ClayFF · GAFF2 표) · `../week06/scripts/build_toluene_box.py` · `../week06/data/Toluene.mol` · `../week06/data/Toluene_gaff2.json` 을 읽으므로, 저장소 전체를 받은 상태여야 한다(주차 폴더만 따로 복사하면 `ModuleNotFoundError: build_toluene_box`).
 1. **폴더 열기**: 터미널 → `conda activate mdai` → `cd week08` → `claude`.
-2. **지시 붙여 넣기**: `prompts.md` 의 지시를 차례로 붙여 넣는다 — P8-1(덱 슬라이드 38) → P8-2(덱 슬라이드 50) → P8-3(덱 슬라이드 61). [ ] 안만 바꾼다. **P8-2 를 붙여 넣기 전에 한 번** Claude Code 입력창에 `!cp expected_output/bad_summary.json out/` 을 친다(교육용 나쁜 예의 요약 · 진공 12 Å · 바인더 QEq · 스크립트가 만들지 않는 파일 · 없으면 나쁜 예의 R3 · R5 근거가 오늘 셀 값으로 바뀌어 ✗ 가 4개로 나옴). 노트북만 따로 돌릴 때는 「`@notebooks/01_stack_cell.ipynb` 를 실행하고 결과를 요약해」(= `python ../run_nb.py notebooks/<이름>.ipynb` · 강좌 실행기 · 직접 보려면 JupyterLab).
+2. **지시 붙여 넣기**: `prompts.md` 의 지시를 차례로 붙여 넣는다 — P8-1(덱 슬라이드 38) → P8-2(덱 슬라이드 50) → P8-3(덱 슬라이드 61). [ ] 안만 바꾼다. P8-2 · P8-3 지시가 `out/bad_summary.json` 이 없으면 `expected_output/` 에서 먼저 복사한다(교육용 나쁜 예의 요약 · 진공 12 Å · 바인더 QEq · 스크립트가 만들지 않는 파일 · 없으면 나쁜 예의 R3 · R5 근거가 오늘 셀 값으로 바뀌어 ✗ 가 4개로 나옴). 노트북만 따로 돌릴 때는 「`@notebooks/01_stack_cell.ipynb` 를 실행하고 결과를 요약해」(= `python ../run_nb.py notebooks/<이름>.ipynb` · 강좌 실행기 · 직접 보려면 JupyterLab).
 3. **승인**: 승인 창의 명령을 읽고 승인한다 — P8-1 = `python ../run_nb.py notebooks/01_stack_cell.ipynb`(안에서 `scripts/stack_cell.py --water 10.0 --ntol 20 --vac 30.0 --packmol … --lmp … --steps 500` · Packmol 배치 → 최소화 43회 → 500 스텝) · P8-2 = `python ../run_nb.py notebooks/02_route_and_check.ipynb`(make_topology → route_ff → check_mix 2회 · `data/topology_*.json` 3개를 같은 내용으로 다시 씀) · P8-3 = `python3 scripts/check_mix.py` 2회. 결과 파일 `out/P8-n_result.md` 저장도 승인한다. `scripts/` · `notebooks/` 를 고치겠다는 창은 거절한다. 실행 시간: 노트북 01 약 9초(LAMMPS 500 스텝 4초) · 노트북 02 약 3초 · check_mix 2회 1초 미만 · 2026-11-26 격리 mdai 실측.
 4. **결과 위치** (`out/`):
    - P8-1 = `stack.data` · `in.stack` · `stack_summary.json` · `log.stack` · `stack_final.data` · `stack_last.dump` · `stack_sideview.json` · `pack_stack/`(Packmol 입력 · 로그)
@@ -29,7 +29,7 @@
    - `in.stack` = 글자까지 같음.
    - `log.stack` = thermo 표(최소화 PE −130,670 → −135,320 · 500 스텝 T 298 → 307 K · PE −135,374 → −135,408)가 같은 LAMMPS 판(22 Jul 2025 · 1코어)에서 글자까지 같다. `Loop time` · `Total wall time` 줄은 컴퓨터마다 달라 비교하지 않는다. LAMMPS 판 · 코어 수가 다르면 끝자리가 달라질 수 있으므로 그때는 아래 체크리스트(층 z 범위 분리 · 판정 ✓/✗ 수)로 판정한다.
    - `stack_sideview.json` 의 `layers` = 석영 0 ~ 10.17 · 물 10.67 ~ 25.1 · 톨루엔 25.12 ~ 49.69 Å(`zmean` 끝자리 0.01 차이는 반올림 경계).
-   - `check_mix_stack.json` 5 ✓ · `check_mix_bad_mix.json` 5 ✗(✗ 가 4개면 2. 의 `bad_summary.json` 복사를 빠뜨린 것).
+   - `check_mix_stack.json` 5 ✓ · `check_mix_bad_mix.json` 5 ✗(✗ 가 4개면 `out/bad_summary.json` 이 없는 채로 돈 것).
 6. **제출**: `out/stack.data` · `out/in.stack` · `out/stack_summary.json` · `out/routed_toluene.json` · `out/check_mix_stack.json` · `out/P8-1_result.md` ~ `P8-3_result.md`(덱 슬라이드 62 산출물).
 7. **바꿔 보기**: `python3 scripts/stack_cell.py --slab off --tag stack_noslab --packmol packmol --lmp lmp`(p p p · slab 보정 없음 · 약 6초) → `out/log.stack_noslab` 의 step 0 E_long · PotEng 를 `log.stack` 과 비교(덱 슬라이드 57 · 기준 = `expected_output/log.stack_noslab` · PE −135,251 vs −130,670 · E_long −37,685 vs −32,049). `--lmp lmp` 를 빼면 LAMMPS 를 돌리지 않아 로그가 생기지 않는다. 건조 계면 = `--water 0 --tag stack_dry --packmol packmol --lmp lmp`(840원자 · 약 3초 · 기준 결과 없음 · `--tag` 를 바꾸지 않으면 `out/stack.*` 제출 파일을 덮어씀).
 
@@ -61,7 +61,7 @@
 | `stack_summary.json` · `stack_sideview.json` | 셀 24.565 × 25.529 × 82.2 Å(z = −2.0 ~ 80.2 · 요약의 `Lz_A` 80.208 = 위 끝) · 540 / 627 / 300 원자 · 층 z 범위 |
 | `in.stack` · `log.stack` · `in.stack_noslab` · `log.stack_noslab` | 조립 in 파일 · 500 스텝 로그(slab 보정 유 · 무) |
 | `routed_toluene.json` · `routed_quartz.json` · `routed_water.json` | 힘장 라우팅 결과(아티팩트 일치) |
-| `bad_summary.json` | 교육용 나쁜 예(`data/in_bad_mix.example`)의 요약(진공 12 Å · 바인더 QEq) · 스크립트가 만들지 않으므로 P8-2 전에 `out/` 으로 복사해 씀 |
+| `bad_summary.json` | 교육용 나쁜 예(`data/in_bad_mix.example`)의 요약(진공 12 Å · 바인더 QEq) · 스크립트가 만들지 않으므로 P8-2 · P8-3 지시가 `out/` 으로 복사해 씀 |
 | `stack_noslab_summary.json` | 바꿔 보기(slab 보정 없음) 요약 |
 | `check_mix_stack.json` · `check_mix_bad_mix.json` | 5 ✓ · 5 ✗ |
 

@@ -4,8 +4,9 @@
 
 ## P15-1 · 내 분자 그래프 → 3층 순전파 해석 (덱 슬라이드 25) → `out/P15-1_result.md`
 ```text
-week15 에서 scripts/mol_graph.py --smiles "[내 SMILES]" 와 scripts/mpnn_forward.py --graph out/graph_mine.json --layers 3 을 차례로 실행하고 out/mpnn_forward.json 을 읽어라. ① 노드 수 · 엣지 수 · 방향족 노드 수를 표로 정리해라. ② reach_from_node0 을 읽고 「3층이면 노드 0 에서 몇 결합 거리 · 몇 개 원자까지 정보가 닿는가」를 graph_distance 로 설명해라. ③ 방향족 · 결합 차수 엣지 특징이 없으면 구분하지 못하는 분자쌍 예를 하나 들어라. ④ readout_y_permuted 와 readout_y 가 같은 이유를 한 줄로 써라. 노드 · 엣지 수는 mol_graph.py 출력과 대조하고, JSON 에 없는 값은 「확인 필요」로 표시해라. 결과는 out/P15-1_result.md 로 저장해라.
+week15 에서 scripts/mol_graph.py --smiles "[Cc1ccccc1]" 와 scripts/mpnn_forward.py --graph out/graph_mine.json --layers 3 을 차례로 실행하고 out/mpnn_forward.json 을 읽어라. ① 노드 수 · 엣지 수 · 방향족 노드 수를 표로 정리해라. ② reach_from_node0 을 읽고 「3층이면 노드 0 에서 몇 결합 거리 · 몇 개 원자까지 정보가 닿는가」를 graph_distance 로 설명해라. ③ 방향족 · 결합 차수 엣지 특징이 없으면 구분하지 못하는 분자쌍 예를 하나 들어라. ④ readout_y_permuted 와 readout_y 가 같은 이유를 한 줄로 써라. 노드 · 엣지 수는 mol_graph.py 출력과 대조하고, JSON 에 없는 값은 「확인 필요」로 표시해라. 결과는 out/P15-1_result.md 로 저장해라.
 ```
+기대 답(기본값 톨루엔 · 3층 · 2026-12-16 mdai 실행값): 노드 7 · 엣지 7 · 방향족 노드 6 · 판독 y 0.5577 = 원자 번호를 섞은 입력 y(차이 0) · 노드 0 에서 L1 2 · L2 4 · L3 6원자(3결합 거리 · 반대편 C4 는 L4 에서 닿음). 2층 기본 실행(y −0.4244)과 판독값이 다른 것은 층 수가 달라서다.
 확인: 노드 · 엣지 수가 mol_graph.py 출력과 같은가 · 「3층 = 3결합 거리」를 graph_distance 로 확인했는가.
 
 ## P15-2 · 보정 판정 · σ 배율 s (덱 슬라이드 48) → `out/P15-2_result.md`

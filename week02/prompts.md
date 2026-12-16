@@ -16,12 +16,13 @@
 
 ## P2-3 · DOI + 초록 → 논문 노트 → 강좌 볼트 (덱 슬라이드 59) → `../loop/vault/papers/<citekey>.md` · `out/P2-3_result.md`
 ```text
-아래 논문의 노트를 @../loop/vault/templates/논문노트.md 템플릿 그대로 작성해라(제목 · 연도 · 학술지 = @data/md_corpus_267.csv 의 같은 DOI 행). 보고 물성 = 물성 · 값 · 단위 · 조건 · 근거 다섯 칸 · 연결 = 템플릿 링크 3개 + 관련 개념 [[ ]] 2개. citekey = 첫 저자 성 + 연도 + 제목 첫 단어(소문자). 초록에 없는 값은 「미기재」로 두고 지어내지 마라. loop_role 은 none(표적 여부는 W18). ../loop/vault/papers/<citekey>.md 로 저장하고(같은 이름이 있으면 먼저 알려라), python ../loop/scripts/lit_extract.py 로 표적이 그대로인지 확인해 out/P2-3_result.md 에 요약해라.
+아래 논문의 노트를 @../loop/vault/templates/논문노트.md 템플릿 그대로 작성해라(제목 · 연도 · 학술지 · 첫 저자 = @data/P2-3_papers.csv 의 같은 DOI 행 · 목록 밖 논문 = @data/md_corpus_267.csv 와 초록 출처). 보고 물성 = 물성 · 값 · 단위 · 조건 · 근거 다섯 칸 · 연결 = 템플릿 링크 3개 + 관련 개념 [[ ]] 2개. citekey = 첫 저자 성 + 연도 + 제목 첫 단어(소문자). 초록에 없는 값은 「미기재」로 두고 지어내지 마라. loop_role 은 none(표적 여부는 W18). ../loop/vault/papers/<citekey>.md 로 저장하고(같은 이름이 있으면 먼저 알려라), python ../loop/scripts/lit_extract.py 로 표적이 그대로인지 확인해 out/P2-3_result.md 에 요약해라.
 
 DOI: [10.1016/j.cis.2021.102565]
-초록: [Zotero 에서 복사한 초록 또는 본문 일부]
+초록: [논문 페이지 또는 Zotero Connector 로 저장한 항목에서 복사한 초록]
 ```
 확인: 보고 물성의 모든 값에 조건 · 근거 또는 「미기재」 · citekey 가 Better BibTeX 규칙과 일치 · `lit_extract.py` 표적이 밀도 1.018 g/cm³ · CED 354.2 MJ/m³ 그대로(새 노트 loop_role: none). Obsidian 에서 `loop/vault` 를 열면 그래프에 점 1개 · 선 5개(템플릿 링크 3 + 개념 2).
+대상 논문 = `data/P2-3_papers.csv`(10편 · DOI · citekey · 첫 저자 · 원문 무료 열람) · 초록은 논문 페이지에서 복사하거나 Zotero Connector 로 저장한 항목에서 복사한다(DOI 로만 추가한 항목은 초록이 빠질 수 있음) · 한 줄 요약 · 계 칸은 붙여 넣은 초록에 따라 달라도 된다.
 폐루프 ① 문헌 단계 설명 · 이전 판 지시(out/ 저장 · W02 템플릿) = `docs/zotero_obsidian_loop.md`.
 
 ## (선택) 채팅형 LLM 으로 쓸 때

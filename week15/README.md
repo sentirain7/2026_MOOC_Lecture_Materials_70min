@@ -20,7 +20,7 @@
 ### 1. 준비물 확인
 - **환경** conda `mdai` (numpy · scipy · scikit-learn · RDKit · torch 와 GPU 는 필요 없음)
 - **이전 주차 산출물** 필요 없음. 이 폴더의 `data/` 두 파일(`sara_molecules.csv` · `comid_coverage.csv`)만 쓴다. W13 · W14 는 개념만 이어진다(덱 슬라이드 2).
-- **내 분자 SMILES 1개** (P15-1 · 예: `data/sara_molecules.csv` 의 한 분자)
+- **내 분자 SMILES 1개** (P15-1 · 기본값 = 톨루엔 `Cc1ccccc1` · 바꿀 때 예: `data/sara_molecules.csv` 의 한 분자)
 
 ### 2. 폴더 열기 (매번 · W01 덱 슬라이드 54 · W02 덱 슬라이드 14)
 터미널 → `conda activate mdai` → `cd 2026_MOOC_Lecture_Materials_70min/week15` → `claude` (저장소 `CLAUDE.md` 의 강좌 규칙을 자동으로 읽음).
@@ -30,7 +30,7 @@
 
 | 차례 | 지시 | 덱 장 | Claude Code 가 실행하는 것 | 결과 위치 |
 |---|---|---|---|---|
-| ① | **P15-1** 내 분자 그래프 → 3층 순전파 해석 | 슬라이드 25 | `scripts/mol_graph.py --smiles "[내 SMILES]"` → `scripts/mpnn_forward.py --graph out/graph_mine.json --layers 3` | `out/graph_mine.json` · `out/mpnn_forward.json` · `out/P15-1_result.md` |
+| ① | **P15-1** 내 분자 그래프 → 3층 순전파 해석 | 슬라이드 25 | `scripts/mol_graph.py --smiles "[Cc1ccccc1]"` → `scripts/mpnn_forward.py --graph out/graph_mine.json --layers 3` | `out/graph_mine.json` · `out/mpnn_forward.json` · `out/P15-1_result.md` |
 | ② | **P15-2** 보정 판정 · σ 배율 s | 슬라이드 48 | `scripts/gp_demo.py` → `scripts/calibration.py` | `out/gp_demo.json` · `out/calibration.json` · `out/P15-2_result.md` |
 | ③ | **P15-3** 획득함수 5종 비교 → κ 선택 | 슬라이드 58 | `scripts/acquisition.py --kappa 2 --rounds 5` | `out/acquisition.json` · `out/P15-3_result.md` |
 
